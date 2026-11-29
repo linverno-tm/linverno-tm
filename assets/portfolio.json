@@ -786,23 +786,6 @@
   },
   {
    "kind": "public",
-   "name": "rizosavdo-sayt",
-   "description": "RIZO sovgʻa doʻkoni sayti",
-   "url": "https://github.com/linverno-tm/rizosavdo-sayt",
-   "stars": 0,
-   "forks": 0,
-   "category": "Web Applications",
-   "platform": "Web",
-   "technologies": [
-    "JavaScript",
-    "HTML"
-   ],
-   "capabilities": [],
-   "maturity": "Active",
-   "rank": 3.4
-  },
-  {
-   "kind": "public",
    "name": "hamkor-nasiya",
    "description": "Ҳамкор Насия — Windows дастури (юклаб олиш)",
    "url": "https://github.com/linverno-tm/hamkor-nasiya",
@@ -815,6 +798,23 @@
     "Installment & credit tracking",
     "Desktop packaging"
    ],
+   "maturity": "Active",
+   "rank": 3.4
+  },
+  {
+   "kind": "public",
+   "name": "rizosavdo-sayt",
+   "description": "RIZO sovgʻa doʻkoni sayti",
+   "url": "https://github.com/linverno-tm/rizosavdo-sayt",
+   "stars": 0,
+   "forks": 0,
+   "category": "Web Applications",
+   "platform": "Web",
+   "technologies": [
+    "JavaScript",
+    "HTML"
+   ],
+   "capabilities": [],
    "maturity": "Active",
    "rank": 3.4
   },

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="2970" viewBox="0 0 900 2970" role="img" aria-labelledby="t d">
 <title id="t">Developer activity — WakaTime and GitHub</title>
-<desc id="d">Developer activity: 81h 47m of coding in the last 7 days, 7 of 7 active days, 41 projects analyzed across 33 technologies.</desc>
+<desc id="d">Developer activity: 81h 48m of coding in the last 7 days, 7 of 7 active days, 41 projects analyzed across 33 technologies.</desc>
 <style>
   text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; fill: #F0F6FC; font-variant-numeric: tabular-nums; }
   .title { font-size: 20px; font-weight: 700; letter-spacing: 0.4px; }
@@ -39,7 +39,7 @@
 <text x="876" y="46" class="range" text-anchor="end">CODING 22 NOV — 28 NOV 2026</text>
 <text x="876" y="68" class="label" text-anchor="end">UPDATED 29 NOV 2026</text>
 <rect x="24.5" y="96.5" width="200" height="87" rx="10" fill="#161B22" stroke="#30363D"/>
-<text x="44" y="142" class="kpi">81h 47m</text>
+<text x="44" y="142" class="kpi">81h 48m</text>
 <text x="44" y="164" class="label">CODING TIME · 7 DAYS</text>
 <rect x="241.5" y="96.5" width="200" height="87" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="261" y="142" class="kpi">7 / 7</text>
@@ -81,19 +81,19 @@
 <path d="M 339.52 424 V 297.26 Q 339.52 292.26 344.52 292.26 H 363.19 Q 368.19 292.26 368.19 297.26 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
 <text x="353.86" y="284.26" class="val" text-anchor="middle">13h 20m</text>
 <text x="353.86" y="446" class="axis" text-anchor="middle">FRI</text>
-<path d="M 388.95 424 V 296.92 Q 388.95 291.92 393.95 291.92 H 412.62 Q 417.62 291.92 417.62 296.92 V 424 Z" fill="#8B7CF6"/>
-<text x="403.29" y="283.92" class="val-hi" text-anchor="middle">13h 23m</text>
+<path d="M 388.95 424 V 296.74 Q 388.95 291.74 393.95 291.74 H 412.62 Q 417.62 291.74 417.62 296.74 V 424 Z" fill="#8B7CF6"/>
+<text x="403.29" y="283.74" class="val-hi" text-anchor="middle">13h 24m</text>
 <text x="403.29" y="446" class="axis" text-anchor="middle">SAT</text>
 <rect x="464.5" y="200.5" width="411" height="263" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="484" y="230" class="label">LANGUAGE DISTRIBUTION</text>
 <text x="856" y="230" class="label" text-anchor="end">7 DAYS</text>
-<path d="M 549 294 A 56 56 0 0 1 571.05 298.52" fill="none" stroke="#8B7CF6" stroke-width="14"/>
-<path d="M 573.18 299.49 A 56 56 0 0 1 588.52 310.32" fill="none" stroke="#5FA8F5" stroke-width="14"/>
-<path d="M 590.15 312.01 A 56 56 0 0 1 598.86 324.51" fill="none" stroke="#4FC1B2" stroke-width="14"/>
-<path d="M 599.89 326.62 A 56 56 0 0 1 603.98 339.36" fill="none" stroke="#E0B25C" stroke-width="14"/>
-<path d="M 604.38 341.67 A 56 56 0 0 1 604.82 354.45" fill="none" stroke="#E27C9A" stroke-width="14"/>
-<path d="M 604.59 356.78 A 56 56 0 1 1 546.65 294.05" fill="none" stroke="#484F58" stroke-width="14"/>
-<text x="549" y="356" class="center" text-anchor="middle" style="font-size:19px">81h 47m</text>
+<path d="M 549 294 A 56 56 0 0 1 571.04 298.52" fill="none" stroke="#8B7CF6" stroke-width="14"/>
+<path d="M 573.18 299.49 A 56 56 0 0 1 588.51 310.32" fill="none" stroke="#5FA8F5" stroke-width="14"/>
+<path d="M 590.14 312.01 A 56 56 0 0 1 598.86 324.5" fill="none" stroke="#4FC1B2" stroke-width="14"/>
+<path d="M 599.88 326.61 A 56 56 0 0 1 603.98 339.34" fill="none" stroke="#E0B25C" stroke-width="14"/>
+<path d="M 604.37 341.65 A 56 56 0 0 1 604.82 354.43" fill="none" stroke="#E27C9A" stroke-width="14"/>
+<path d="M 604.59 356.76 A 56 56 0 1 1 546.65 294.05" fill="none" stroke="#484F58" stroke-width="14"/>
+<text x="549" y="356" class="center" text-anchor="middle" style="font-size:19px">81h 48m</text>
 <text x="549" y="372" class="center-sub" text-anchor="middle">TOTAL TIME</text>
 <circle cx="639" cy="287.5" r="4.5" fill="#8B7CF6"/>
 <text x="652" y="292" class="legend">TypeScript</text>
@@ -112,7 +112,7 @@
 <text x="856" y="392" class="meta" text-anchor="end">3h 06m · 3.8%</text>
 <circle cx="639" cy="412.5" r="4.5" fill="#484F58"/>
 <text x="652" y="417" class="legend dim">Other</text>
-<text x="856" y="417" class="meta" text-anchor="end">61h 41m · 75.4%</text>
+<text x="856" y="417" class="meta" text-anchor="end">61h 42m · 75.4%</text>
 <rect x="24.5" y="480.5" width="391" height="257" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="44" y="510" class="label">CODING HOURS HEATMAP</text>
 <text x="396" y="510" class="label" text-anchor="end">HOUR OF DAY</text>
@@ -223,7 +223,7 @@
 <text x="452" y="540" class="label">MOST USED LANGUAGE</text>
 <text x="452" y="562" class="ins">TypeScript<tspan class="ins-sub"> · 5h 29m</tspan></text>
 <text x="654" y="540" class="label">MOST PRODUCTIVE DAY</text>
-<text x="654" y="562" class="ins">Saturday<tspan class="ins-sub"> · 13h 23m</tspan></text>
+<text x="654" y="562" class="ins">Saturday<tspan class="ins-sub"> · 13h 24m</tspan></text>
 <text x="452" y="602" class="label">DAILY AVERAGE</text>
 <text x="452" y="624" class="ins">11h 41m</text>
 <text x="654" y="602" class="label">LONGEST SESSION</text>
