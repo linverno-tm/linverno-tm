@@ -684,23 +684,6 @@
   },
   {
    "kind": "private",
-   "title": "Customer Management System",
-   "category": "Business Software",
-   "platform": "Web",
-   "technologies": [
-    "TypeScript",
-    "JavaScript",
-    "React",
-    "Node.js"
-   ],
-   "capabilities": [
-    "Customer management"
-   ],
-   "maturity": "Active",
-   "rank": 4
-  },
-  {
-   "kind": "private",
    "title": "Software Project",
    "category": null,
    "platform": null,
@@ -893,6 +876,23 @@
    "capabilities": [],
    "maturity": "Active",
    "rank": 3.2
+  },
+  {
+   "kind": "private",
+   "title": "Customer Management System",
+   "category": "Business Software",
+   "platform": "Web",
+   "technologies": [
+    "TypeScript",
+    "JavaScript",
+    "React",
+    "Node.js"
+   ],
+   "capabilities": [
+    "Customer management"
+   ],
+   "maturity": "Maintained",
+   "rank": 3
   },
   {
    "kind": "public",
@@ -1459,11 +1459,11 @@
  "maturity": [
   {
    "name": "Active",
-   "count": 27
+   "count": 26
   },
   {
    "name": "Maintained",
-   "count": 13
+   "count": 14
   },
   {
    "name": "Experimental",
