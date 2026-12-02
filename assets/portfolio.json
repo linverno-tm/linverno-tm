@@ -2,7 +2,7 @@
  "login": "linverno-tm",
  "mode": "private",
  "partial": false,
- "generatedAt": "2026-12-01",
+ "generatedAt": "2026-12-02",
  "counts": {
   "repositories": 45,
   "projects": 41,
@@ -1471,13 +1471,9 @@
   }
  ],
  "activity": {
-  "windowStart": "2026-06-02",
-  "windowEnd": "2026-12-01",
+  "windowStart": "2026-06-03",
+  "windowEnd": "2026-12-02",
   "days": [
-   {
-    "date": "2026-06-02",
-    "count": 0
-   },
    {
     "date": "2026-06-03",
     "count": 0
@@ -2204,6 +2200,10 @@
    },
    {
     "date": "2026-12-01",
+    "count": 0
+   },
+   {
+    "date": "2026-12-02",
     "count": 0
    }
   ],
