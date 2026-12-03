@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="2970" viewBox="0 0 900 2970" role="img" aria-labelledby="t d">
 <title id="t">Developer activity — WakaTime and GitHub</title>
-<desc id="d">Developer activity: 60h 49m of coding in the last 7 days, 7 of 7 active days, 41 projects analyzed across 33 technologies.</desc>
+<desc id="d">Developer activity: 50h 17m of coding in the last 7 days, 6 of 7 active days, 41 projects analyzed across 33 technologies.</desc>
 <style>
   text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; fill: #F0F6FC; font-variant-numeric: tabular-nums; }
   .title { font-size: 20px; font-weight: 700; letter-spacing: 0.4px; }
@@ -36,13 +36,13 @@
 <rect x="0.5" y="0.5" width="899" height="2969" rx="12" fill="none" stroke="#30363D"/>
 <text x="24" y="46" class="title">DEVELOPER ACTIVITY</text>
 <text x="24" y="68" class="label">WAKATIME + GITHUB • UPDATED DAILY</text>
-<text x="876" y="46" class="range" text-anchor="end">CODING 25 NOV — 1 DEC 2026</text>
-<text x="876" y="68" class="label" text-anchor="end">UPDATED 2 DEC 2026</text>
+<text x="876" y="46" class="range" text-anchor="end">CODING 26 NOV — 2 DEC 2026</text>
+<text x="876" y="68" class="label" text-anchor="end">UPDATED 3 DEC 2026</text>
 <rect x="24.5" y="96.5" width="200" height="87" rx="10" fill="#161B22" stroke="#30363D"/>
-<text x="44" y="142" class="kpi">60h 49m</text>
+<text x="44" y="142" class="kpi">50h 17m</text>
 <text x="44" y="164" class="label">CODING TIME · 7 DAYS</text>
 <rect x="241.5" y="96.5" width="200" height="87" rx="10" fill="#161B22" stroke="#30363D"/>
-<text x="261" y="142" class="kpi">7 / 7</text>
+<text x="261" y="142" class="kpi">6 / 7</text>
 <text x="261" y="164" class="label">ACTIVE CODING DAYS</text>
 <rect x="458.5" y="96.5" width="200" height="87" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="478" y="142" class="kpi">41</text>
@@ -63,56 +63,55 @@
 <text x="72" y="309.5" class="axis" text-anchor="end">12h</text>
 <line x1="82" y1="266" x2="428" y2="266" stroke="#21262D" stroke-width="1" stroke-dasharray="2 4"/>
 <text x="72" y="270" class="axis" text-anchor="end">16h</text>
-<path d="M 92.38 424 V 324.78 Q 92.38 319.78 97.38 319.78 H 116.05 Q 121.05 319.78 121.05 324.78 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
-<text x="106.71" y="311.78" class="val" text-anchor="middle">10h 33m</text>
-<text x="106.71" y="446" class="axis" text-anchor="middle">WED</text>
-<path d="M 141.81 424 V 326.43 Q 141.81 321.43 146.81 321.43 H 165.48 Q 170.48 321.43 170.48 326.43 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
-<text x="156.14" y="313.43" class="val" text-anchor="middle">10h 23m</text>
-<text x="156.14" y="446" class="axis" text-anchor="middle">THU</text>
-<path d="M 191.24 424 V 297.26 Q 191.24 292.26 196.24 292.26 H 214.91 Q 219.91 292.26 219.91 297.26 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
-<text x="205.57" y="284.26" class="val" text-anchor="middle">13h 20m</text>
-<text x="205.57" y="446" class="axis" text-anchor="middle">FRI</text>
-<path d="M 240.67 424 V 296.74 Q 240.67 291.74 245.67 291.74 H 264.33 Q 269.33 291.74 269.33 296.74 V 424 Z" fill="#8B7CF6"/>
-<text x="255" y="283.74" class="val-hi" text-anchor="middle">13h 24m</text>
-<text x="255" y="446" class="axis" text-anchor="middle">SAT</text>
-<path d="M 290.09 424 V 379.41 Q 290.09 374.41 295.09 374.41 H 313.76 Q 318.76 374.41 318.76 379.41 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
-<text x="304.43" y="366.41" class="val" text-anchor="middle">5h 01m</text>
-<text x="304.43" y="446" class="axis" text-anchor="middle">SUN</text>
-<path d="M 339.52 424 V 353.3 Q 339.52 348.3 344.52 348.3 H 363.19 Q 368.19 348.3 368.19 353.3 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
-<text x="353.86" y="340.3" class="val" text-anchor="middle">7h 40m</text>
-<text x="353.86" y="446" class="axis" text-anchor="middle">MON</text>
-<path d="M 388.95 424 V 421.72 Q 388.95 419.43 391.23 419.43 H 415.34 Q 417.62 419.43 417.62 421.72 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
-<text x="403.29" y="411.43" class="val" text-anchor="middle">28m</text>
-<text x="403.29" y="446" class="axis" text-anchor="middle">TUE</text>
+<path d="M 92.38 424 V 326.43 Q 92.38 321.43 97.38 321.43 H 116.05 Q 121.05 321.43 121.05 326.43 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
+<text x="106.71" y="313.43" class="val" text-anchor="middle">10h 23m</text>
+<text x="106.71" y="446" class="axis" text-anchor="middle">THU</text>
+<path d="M 141.81 424 V 297.26 Q 141.81 292.26 146.81 292.26 H 165.48 Q 170.48 292.26 170.48 297.26 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
+<text x="156.14" y="284.26" class="val" text-anchor="middle">13h 20m</text>
+<text x="156.14" y="446" class="axis" text-anchor="middle">FRI</text>
+<path d="M 191.24 424 V 296.74 Q 191.24 291.74 196.24 291.74 H 214.91 Q 219.91 291.74 219.91 296.74 V 424 Z" fill="#8B7CF6"/>
+<text x="205.57" y="283.74" class="val-hi" text-anchor="middle">13h 24m</text>
+<text x="205.57" y="446" class="axis" text-anchor="middle">SAT</text>
+<path d="M 240.67 424 V 379.41 Q 240.67 374.41 245.67 374.41 H 264.33 Q 269.33 374.41 269.33 379.41 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
+<text x="255" y="366.41" class="val" text-anchor="middle">5h 01m</text>
+<text x="255" y="446" class="axis" text-anchor="middle">SUN</text>
+<path d="M 290.09 424 V 353.3 Q 290.09 348.3 295.09 348.3 H 313.76 Q 318.76 348.3 318.76 353.3 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
+<text x="304.43" y="340.3" class="val" text-anchor="middle">7h 40m</text>
+<text x="304.43" y="446" class="axis" text-anchor="middle">MON</text>
+<path d="M 339.52 424 V 421.68 Q 339.52 419.36 341.84 419.36 H 365.87 Q 368.19 419.36 368.19 421.68 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
+<text x="353.86" y="411.36" class="val" text-anchor="middle">28m</text>
+<text x="353.86" y="446" class="axis" text-anchor="middle">TUE</text>
+<rect x="388.95" y="421" width="28.67" height="3" rx="1.5" fill="#21262D"/>
+<text x="403.29" y="446" class="axis" text-anchor="middle">WED</text>
 <rect x="464.5" y="200.5" width="411" height="263" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="484" y="230" class="label">LANGUAGE DISTRIBUTION</text>
 <text x="856" y="230" class="label" text-anchor="end">7 DAYS</text>
-<path d="M 549 294 A 56 56 0 0 1 576.02 300.95" fill="none" stroke="#8B7CF6" stroke-width="14"/>
-<path d="M 578.05 302.12 A 56 56 0 0 1 591.25 313.25" fill="none" stroke="#5FA8F5" stroke-width="14"/>
-<path d="M 592.76 315.05 A 56 56 0 0 1 600 326.88" fill="none" stroke="#4FC1B2" stroke-width="14"/>
-<path d="M 600.93 329.03 A 56 56 0 0 1 604.44 342.11" fill="none" stroke="#E0B25C" stroke-width="14"/>
-<path d="M 604.72 344.44 A 56 56 0 0 1 604.51 357.39" fill="none" stroke="#E27C9A" stroke-width="14"/>
-<path d="M 604.15 359.71 A 56 56 0 1 1 546.65 294.05" fill="none" stroke="#484F58" stroke-width="14"/>
-<text x="549" y="356" class="center" text-anchor="middle" style="font-size:19px">60h 49m</text>
+<path d="M 549 294 A 56 56 0 0 1 579.9 303.3" fill="none" stroke="#8B7CF6" stroke-width="14"/>
+<path d="M 581.83 304.63 A 56 56 0 0 1 595.57 318.9" fill="none" stroke="#5FA8F5" stroke-width="14"/>
+<path d="M 596.83 320.88 A 56 56 0 0 1 602.27 332.73" fill="none" stroke="#4FC1B2" stroke-width="14"/>
+<path d="M 602.95 334.98 A 56 56 0 0 1 604.95 347.68" fill="none" stroke="#E0B25C" stroke-width="14"/>
+<path d="M 605 350.03 A 56 56 0 0 1 603.85 361.27" fill="none" stroke="#E27C9A" stroke-width="14"/>
+<path d="M 603.33 363.56 A 56 56 0 1 1 546.65 294.05" fill="none" stroke="#484F58" stroke-width="14"/>
+<text x="549" y="356" class="center" text-anchor="middle" style="font-size:19px">50h 17m</text>
 <text x="549" y="372" class="center-sub" text-anchor="middle">TOTAL TIME</text>
 <circle cx="639" cy="287.5" r="4.5" fill="#8B7CF6"/>
 <text x="652" y="292" class="legend">Python</text>
-<text x="856" y="292" class="meta" text-anchor="end">5h 05m · 8.3%</text>
+<text x="856" y="292" class="meta" text-anchor="end">4h 52m · 9.7%</text>
 <circle cx="639" cy="312.5" r="4.5" fill="#5FA8F5"/>
 <text x="652" y="317" class="legend">Image (png)</text>
-<text x="856" y="317" class="meta" text-anchor="end">3h 07m · 5.1%</text>
+<text x="856" y="317" class="meta" text-anchor="end">2h 58m · 5.9%</text>
 <circle cx="639" cy="337.5" r="4.5" fill="#4FC1B2"/>
-<text x="652" y="342" class="legend">TypeScript</text>
-<text x="856" y="342" class="meta" text-anchor="end">2h 30m · 4.1%</text>
+<text x="652" y="342" class="legend">PowerShell</text>
+<text x="856" y="342" class="meta" text-anchor="end">1h 57m · 3.9%</text>
 <circle cx="639" cy="362.5" r="4.5" fill="#E0B25C"/>
-<text x="652" y="367" class="legend">PowerShell</text>
-<text x="856" y="367" class="meta" text-anchor="end">2h 27m · 4.0%</text>
+<text x="652" y="367" class="legend">TypeScript</text>
+<text x="856" y="367" class="meta" text-anchor="end">1h 55m · 3.8%</text>
 <circle cx="639" cy="387.5" r="4.5" fill="#E27C9A"/>
-<text x="652" y="392" class="legend">Image (jpeg)</text>
-<text x="856" y="392" class="meta" text-anchor="end">2h 20m · 3.8%</text>
+<text x="652" y="392" class="legend">Markdown</text>
+<text x="856" y="392" class="meta" text-anchor="end">1h 41m · 3.4%</text>
 <circle cx="639" cy="412.5" r="4.5" fill="#484F58"/>
 <text x="652" y="417" class="legend dim">Other</text>
-<text x="856" y="417" class="meta" text-anchor="end">45h 20m · 74.5%</text>
+<text x="856" y="417" class="meta" text-anchor="end">36h 54m · 73.4%</text>
 <rect x="24.5" y="480.5" width="391" height="257" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="44" y="510" class="label">CODING HOURS HEATMAP</text>
 <text x="396" y="510" class="label" text-anchor="end">HOUR OF DAY</text>
@@ -120,93 +119,93 @@
 <text x="158.5" y="534" class="heat">06</text>
 <text x="239" y="534" class="heat">12</text>
 <text x="319.5" y="534" class="heat">18</text>
-<text x="68" y="556" class="heat" text-anchor="end">WED</text>
+<text x="68" y="556" class="heat" text-anchor="end">THU</text>
 <rect x="78" y="542" width="22.83" height="20" rx="4" fill="#21262D"/>
 <rect x="104.83" y="542" width="22.83" height="20" rx="4" fill="#21262D"/>
-<rect x="131.67" y="542" width="22.83" height="20" rx="4" fill="#393862"/>
-<rect x="158.5" y="542" width="22.83" height="20" rx="4" fill="#21262D"/>
+<rect x="131.67" y="542" width="22.83" height="20" rx="4" fill="#21262D"/>
+<rect x="158.5" y="542" width="22.83" height="20" rx="4" fill="#393862"/>
 <rect x="185.33" y="542" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="212.17" y="542" width="22.83" height="20" rx="4" fill="#393862"/>
+<rect x="212.17" y="542" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="239" y="542" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="265.83" y="542" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="292.67" y="542" width="22.83" height="20" rx="4" fill="#6f65c3"/>
-<rect x="319.5" y="542" width="22.83" height="20" rx="4" fill="#534d90"/>
-<rect x="346.33" y="542" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="373.17" y="542" width="22.83" height="20" rx="4" fill="#393862"/>
-<text x="68" y="580" class="heat" text-anchor="end">THU</text>
+<rect x="319.5" y="542" width="22.83" height="20" rx="4" fill="#6f65c3"/>
+<rect x="346.33" y="542" width="22.83" height="20" rx="4" fill="#21262D"/>
+<rect x="373.17" y="542" width="22.83" height="20" rx="4" fill="#21262D"/>
+<text x="68" y="580" class="heat" text-anchor="end">FRI</text>
 <rect x="78" y="566" width="22.83" height="20" rx="4" fill="#21262D"/>
 <rect x="104.83" y="566" width="22.83" height="20" rx="4" fill="#21262D"/>
 <rect x="131.67" y="566" width="22.83" height="20" rx="4" fill="#21262D"/>
 <rect x="158.5" y="566" width="22.83" height="20" rx="4" fill="#393862"/>
-<rect x="185.33" y="566" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="212.17" y="566" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
+<rect x="185.33" y="566" width="22.83" height="20" rx="4" fill="#534d90"/>
+<rect x="212.17" y="566" width="22.83" height="20" rx="4" fill="#6f65c3"/>
 <rect x="239" y="566" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="265.83" y="566" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="292.67" y="566" width="22.83" height="20" rx="4" fill="#6f65c3"/>
-<rect x="319.5" y="566" width="22.83" height="20" rx="4" fill="#6f65c3"/>
-<rect x="346.33" y="566" width="22.83" height="20" rx="4" fill="#21262D"/>
-<rect x="373.17" y="566" width="22.83" height="20" rx="4" fill="#21262D"/>
-<text x="68" y="604" class="heat" text-anchor="end">FRI</text>
-<rect x="78" y="590" width="22.83" height="20" rx="4" fill="#21262D"/>
-<rect x="104.83" y="590" width="22.83" height="20" rx="4" fill="#21262D"/>
-<rect x="131.67" y="590" width="22.83" height="20" rx="4" fill="#21262D"/>
+<rect x="292.67" y="566" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
+<rect x="319.5" y="566" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
+<rect x="346.33" y="566" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
+<rect x="373.17" y="566" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
+<text x="68" y="604" class="heat" text-anchor="end">SAT</text>
+<rect x="78" y="590" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
+<rect x="104.83" y="590" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
+<rect x="131.67" y="590" width="22.83" height="20" rx="4" fill="#6f65c3"/>
 <rect x="158.5" y="590" width="22.83" height="20" rx="4" fill="#393862"/>
 <rect x="185.33" y="590" width="22.83" height="20" rx="4" fill="#534d90"/>
-<rect x="212.17" y="590" width="22.83" height="20" rx="4" fill="#6f65c3"/>
-<rect x="239" y="590" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
+<rect x="212.17" y="590" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
+<rect x="239" y="590" width="22.83" height="20" rx="4" fill="#534d90"/>
 <rect x="265.83" y="590" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="292.67" y="590" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="319.5" y="590" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
+<rect x="292.67" y="590" width="22.83" height="20" rx="4" fill="#393862"/>
+<rect x="319.5" y="590" width="22.83" height="20" rx="4" fill="#393862"/>
 <rect x="346.33" y="590" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="373.17" y="590" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<text x="68" y="628" class="heat" text-anchor="end">SAT</text>
-<rect x="78" y="614" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="104.83" y="614" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="131.67" y="614" width="22.83" height="20" rx="4" fill="#6f65c3"/>
-<rect x="158.5" y="614" width="22.83" height="20" rx="4" fill="#393862"/>
-<rect x="185.33" y="614" width="22.83" height="20" rx="4" fill="#534d90"/>
-<rect x="212.17" y="614" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="239" y="614" width="22.83" height="20" rx="4" fill="#534d90"/>
-<rect x="265.83" y="614" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
+<rect x="373.17" y="590" width="22.83" height="20" rx="4" fill="#393862"/>
+<text x="68" y="628" class="heat" text-anchor="end">SUN</text>
+<rect x="78" y="614" width="22.83" height="20" rx="4" fill="#21262D"/>
+<rect x="104.83" y="614" width="22.83" height="20" rx="4" fill="#21262D"/>
+<rect x="131.67" y="614" width="22.83" height="20" rx="4" fill="#21262D"/>
+<rect x="158.5" y="614" width="22.83" height="20" rx="4" fill="#21262D"/>
+<rect x="185.33" y="614" width="22.83" height="20" rx="4" fill="#6f65c3"/>
+<rect x="212.17" y="614" width="22.83" height="20" rx="4" fill="#6f65c3"/>
+<rect x="239" y="614" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
+<rect x="265.83" y="614" width="22.83" height="20" rx="4" fill="#393862"/>
 <rect x="292.67" y="614" width="22.83" height="20" rx="4" fill="#393862"/>
-<rect x="319.5" y="614" width="22.83" height="20" rx="4" fill="#393862"/>
-<rect x="346.33" y="614" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
+<rect x="319.5" y="614" width="22.83" height="20" rx="4" fill="#21262D"/>
+<rect x="346.33" y="614" width="22.83" height="20" rx="4" fill="#21262D"/>
 <rect x="373.17" y="614" width="22.83" height="20" rx="4" fill="#393862"/>
-<text x="68" y="652" class="heat" text-anchor="end">SUN</text>
-<rect x="78" y="638" width="22.83" height="20" rx="4" fill="#21262D"/>
-<rect x="104.83" y="638" width="22.83" height="20" rx="4" fill="#21262D"/>
+<text x="68" y="652" class="heat" text-anchor="end">MON</text>
+<rect x="78" y="638" width="22.83" height="20" rx="4" fill="#393862"/>
+<rect x="104.83" y="638" width="22.83" height="20" rx="4" fill="#393862"/>
 <rect x="131.67" y="638" width="22.83" height="20" rx="4" fill="#21262D"/>
-<rect x="158.5" y="638" width="22.83" height="20" rx="4" fill="#21262D"/>
+<rect x="158.5" y="638" width="22.83" height="20" rx="4" fill="#393862"/>
 <rect x="185.33" y="638" width="22.83" height="20" rx="4" fill="#6f65c3"/>
-<rect x="212.17" y="638" width="22.83" height="20" rx="4" fill="#6f65c3"/>
+<rect x="212.17" y="638" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="239" y="638" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="265.83" y="638" width="22.83" height="20" rx="4" fill="#393862"/>
+<rect x="265.83" y="638" width="22.83" height="20" rx="4" fill="#6f65c3"/>
 <rect x="292.67" y="638" width="22.83" height="20" rx="4" fill="#393862"/>
-<rect x="319.5" y="638" width="22.83" height="20" rx="4" fill="#21262D"/>
+<rect x="319.5" y="638" width="22.83" height="20" rx="4" fill="#534d90"/>
 <rect x="346.33" y="638" width="22.83" height="20" rx="4" fill="#21262D"/>
-<rect x="373.17" y="638" width="22.83" height="20" rx="4" fill="#393862"/>
-<text x="68" y="676" class="heat" text-anchor="end">MON</text>
-<rect x="78" y="662" width="22.83" height="20" rx="4" fill="#393862"/>
-<rect x="104.83" y="662" width="22.83" height="20" rx="4" fill="#393862"/>
+<rect x="373.17" y="638" width="22.83" height="20" rx="4" fill="#21262D"/>
+<text x="68" y="676" class="heat" text-anchor="end">TUE</text>
+<rect x="78" y="662" width="22.83" height="20" rx="4" fill="#21262D"/>
+<rect x="104.83" y="662" width="22.83" height="20" rx="4" fill="#21262D"/>
 <rect x="131.67" y="662" width="22.83" height="20" rx="4" fill="#21262D"/>
 <rect x="158.5" y="662" width="22.83" height="20" rx="4" fill="#393862"/>
-<rect x="185.33" y="662" width="22.83" height="20" rx="4" fill="#6f65c3"/>
-<rect x="212.17" y="662" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="239" y="662" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="265.83" y="662" width="22.83" height="20" rx="4" fill="#6f65c3"/>
-<rect x="292.67" y="662" width="22.83" height="20" rx="4" fill="#393862"/>
-<rect x="319.5" y="662" width="22.83" height="20" rx="4" fill="#534d90"/>
+<rect x="185.33" y="662" width="22.83" height="20" rx="4" fill="#21262D"/>
+<rect x="212.17" y="662" width="22.83" height="20" rx="4" fill="#21262D"/>
+<rect x="239" y="662" width="22.83" height="20" rx="4" fill="#393862"/>
+<rect x="265.83" y="662" width="22.83" height="20" rx="4" fill="#393862"/>
+<rect x="292.67" y="662" width="22.83" height="20" rx="4" fill="#21262D"/>
+<rect x="319.5" y="662" width="22.83" height="20" rx="4" fill="#21262D"/>
 <rect x="346.33" y="662" width="22.83" height="20" rx="4" fill="#21262D"/>
 <rect x="373.17" y="662" width="22.83" height="20" rx="4" fill="#21262D"/>
-<text x="68" y="700" class="heat" text-anchor="end">TUE</text>
+<text x="68" y="700" class="heat" text-anchor="end">WED</text>
 <rect x="78" y="686" width="22.83" height="20" rx="4" fill="#21262D"/>
 <rect x="104.83" y="686" width="22.83" height="20" rx="4" fill="#21262D"/>
 <rect x="131.67" y="686" width="22.83" height="20" rx="4" fill="#21262D"/>
-<rect x="158.5" y="686" width="22.83" height="20" rx="4" fill="#393862"/>
+<rect x="158.5" y="686" width="22.83" height="20" rx="4" fill="#21262D"/>
 <rect x="185.33" y="686" width="22.83" height="20" rx="4" fill="#21262D"/>
 <rect x="212.17" y="686" width="22.83" height="20" rx="4" fill="#21262D"/>
-<rect x="239" y="686" width="22.83" height="20" rx="4" fill="#393862"/>
-<rect x="265.83" y="686" width="22.83" height="20" rx="4" fill="#393862"/>
+<rect x="239" y="686" width="22.83" height="20" rx="4" fill="#21262D"/>
+<rect x="265.83" y="686" width="22.83" height="20" rx="4" fill="#21262D"/>
 <rect x="292.67" y="686" width="22.83" height="20" rx="4" fill="#21262D"/>
 <rect x="319.5" y="686" width="22.83" height="20" rx="4" fill="#21262D"/>
 <rect x="346.33" y="686" width="22.83" height="20" rx="4" fill="#21262D"/>
@@ -221,17 +220,17 @@
 <rect x="432.5" y="480.5" width="443" height="257" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="452" y="510" class="label">CODING INSIGHTS</text>
 <text x="452" y="540" class="label">MOST USED LANGUAGE</text>
-<text x="452" y="562" class="ins">Python<tspan class="ins-sub"> · 5h 05m</tspan></text>
+<text x="452" y="562" class="ins">Python<tspan class="ins-sub"> · 4h 52m</tspan></text>
 <text x="654" y="540" class="label">MOST PRODUCTIVE DAY</text>
 <text x="654" y="562" class="ins">Saturday<tspan class="ins-sub"> · 13h 24m</tspan></text>
 <text x="452" y="602" class="label">DAILY AVERAGE</text>
-<text x="452" y="624" class="ins">8h 41m</text>
+<text x="452" y="624" class="ins">7h 11m</text>
 <text x="654" y="602" class="label">LONGEST SESSION</text>
 <text x="654" y="624" class="ins">7h 05m<tspan class="ins-sub"> · Fri 16:55–23:59</tspan></text>
 <text x="452" y="664" class="label">ACTIVE DAYS</text>
-<text x="452" y="686" class="ins">7 / 7<tspan class="ins-sub"> · 100% of the week</tspan></text>
+<text x="452" y="686" class="ins">6 / 7<tspan class="ins-sub"> · 86% of the week</tspan></text>
 <text x="654" y="664" class="label">PEAK HOURS</text>
-<text x="654" y="686" class="ins">12:00–14:00<tspan class="ins-sub"> · 10h 36m</tspan></text>
+<text x="654" y="686" class="ins">12:00–14:00<tspan class="ins-sub"> · 8h 40m</tspan></text>
 <text x="24" y="774" class="sec">PROJECT ECOSYSTEM</text>
 <line x1="201.53" y1="770" x2="577.54" y2="770" stroke="#30363D" stroke-width="1"/>
 <text x="876" y="774" class="label" text-anchor="end">41 PROJECTS · 20 PUBLIC · 21 PRIVATE</text>
@@ -488,14 +487,14 @@
 <text x="478" y="2256" class="sub faint">Android bulk SMS tool on Flutter. Two-stage xlsx/csv parse…</text>
 <text x="24" y="2356" class="sec">DEVELOPMENT ACTIVITY</text>
 <line x1="231.17" y1="2352" x2="591.28" y2="2352" stroke="#30363D" stroke-width="1"/>
-<text x="876" y="2356" class="label" text-anchor="end">GITHUB COMMITS · 3 JUN — 2 DEC 2026</text>
+<text x="876" y="2356" class="label" text-anchor="end">GITHUB COMMITS · 4 JUN — 3 DEC 2026</text>
 <rect x="24.5" y="2376.5" width="539" height="213" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="44" y="2406" class="label">COMMIT ACTIVITY</text>
 <text x="544" y="2406" class="label" text-anchor="end">ALL ANALYZED REPOSITORIES</text>
 <text x="78" y="2432" class="heat">JUN</text>
 <rect x="78" y="2440" width="11" height="11" rx="2.5" fill="#161B22"/>
 <rect x="78" y="2454" width="11" height="11" rx="2.5" fill="#161B22"/>
-<rect x="78" y="2468" width="11" height="11" rx="2.5" fill="#21262D"/>
+<rect x="78" y="2468" width="11" height="11" rx="2.5" fill="#161B22"/>
 <rect x="78" y="2482" width="11" height="11" rx="2.5" fill="#21262D"/>
 <rect x="78" y="2496" width="11" height="11" rx="2.5" fill="#21262D"/>
 <rect x="78" y="2510" width="11" height="11" rx="2.5" fill="#21262D"/>
@@ -683,6 +682,7 @@
 <rect x="442" y="2440" width="11" height="11" rx="2.5" fill="#21262D"/>
 <rect x="442" y="2454" width="11" height="11" rx="2.5" fill="#21262D"/>
 <rect x="442" y="2468" width="11" height="11" rx="2.5" fill="#21262D"/>
+<rect x="442" y="2482" width="11" height="11" rx="2.5" fill="#21262D"/>
 <text x="68" y="2449" class="heat" text-anchor="end">MON</text>
 <text x="68" y="2477" class="heat" text-anchor="end">WED</text>
 <text x="68" y="2505" class="heat" text-anchor="end">FRI</text>
@@ -700,7 +700,7 @@
 <text x="600" y="2472" class="sub">Last 90 days</text>
 <text x="856" y="2472" class="legend" text-anchor="end">356 commits</text>
 <text x="600" y="2500" class="sub">Active projects · 30 days</text>
-<text x="856" y="2500" class="legend" text-anchor="end">13</text>
+<text x="856" y="2500" class="legend" text-anchor="end">9</text>
 <text x="600" y="2528" class="sub">Longest streak</text>
 <text x="856" y="2528" class="legend" text-anchor="end">13 days</text>
 <text x="600" y="2556" class="sub">Most active</text>
