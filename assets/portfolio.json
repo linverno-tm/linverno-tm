@@ -2,7 +2,7 @@
  "login": "linverno-tm",
  "mode": "private",
  "partial": false,
- "generatedAt": "2026-12-03",
+ "generatedAt": "2026-12-04",
  "counts": {
   "repositories": 45,
   "projects": 41,
@@ -348,30 +348,6 @@
   },
   {
    "kind": "private",
-   "title": "Retail Operations Platform IV",
-   "category": "Business Software",
-   "platform": "Web",
-   "technologies": [
-    "TypeScript",
-    "JavaScript",
-    "Python",
-    "HTML",
-    "React",
-    "Node.js"
-   ],
-   "capabilities": [
-    "Inventory management",
-    "Sales & POS",
-    "Installment & credit tracking",
-    "Customer management",
-    "Multi-branch data consolidation",
-    "Payments integration"
-   ],
-   "maturity": "Active",
-   "rank": 5.4
-  },
-  {
-   "kind": "private",
    "title": "API Service",
    "category": "Backend Systems",
    "platform": "Backend",
@@ -590,6 +566,30 @@
     "Desktop packaging"
    ],
    "maturity": "Active",
+   "rank": 4.4
+  },
+  {
+   "kind": "private",
+   "title": "Retail Operations Platform IV",
+   "category": "Business Software",
+   "platform": "Web",
+   "technologies": [
+    "TypeScript",
+    "JavaScript",
+    "Python",
+    "HTML",
+    "React",
+    "Node.js"
+   ],
+   "capabilities": [
+    "Inventory management",
+    "Sales & POS",
+    "Installment & credit tracking",
+    "Customer management",
+    "Multi-branch data consolidation",
+    "Payments integration"
+   ],
+   "maturity": "Maintained",
    "rank": 4.4
   },
   {
@@ -1459,11 +1459,11 @@
  "maturity": [
   {
    "name": "Active",
-   "count": 26
+   "count": 25
   },
   {
    "name": "Maintained",
-   "count": 14
+   "count": 15
   },
   {
    "name": "Experimental",
@@ -1471,13 +1471,9 @@
   }
  ],
  "activity": {
-  "windowStart": "2026-06-04",
-  "windowEnd": "2026-12-03",
+  "windowStart": "2026-06-05",
+  "windowEnd": "2026-12-04",
   "days": [
-   {
-    "date": "2026-06-04",
-    "count": 0
-   },
    {
     "date": "2026-06-05",
     "count": 0
@@ -2205,11 +2201,15 @@
    {
     "date": "2026-12-03",
     "count": 0
+   },
+   {
+    "date": "2026-12-04",
+    "count": 0
    }
   ],
   "total": 422,
   "last90": 356,
-  "activeProjects30": 9,
+  "activeProjects30": 8,
   "longestStreak": 13,
   "currentStreak": 0,
   "mostActive": {

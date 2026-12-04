@@ -80,18 +80,18 @@
 <text x="304.43" y="446" class="axis" text-anchor="middle">TUE</text>
 <rect x="339.52" y="421" width="28.67" height="3" rx="1.5" fill="#21262D"/>
 <text x="353.86" y="446" class="axis" text-anchor="middle">WED</text>
-<path d="M 388.95 424 V 366.39 Q 388.95 361.39 393.95 361.39 H 412.62 Q 417.62 361.39 417.62 366.39 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
-<text x="403.29" y="353.39" class="val" text-anchor="middle">6h 20m</text>
+<path d="M 388.95 424 V 366.35 Q 388.95 361.35 393.95 361.35 H 412.62 Q 417.62 361.35 417.62 366.35 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
+<text x="403.29" y="353.35" class="val" text-anchor="middle">6h 21m</text>
 <text x="403.29" y="446" class="axis" text-anchor="middle">THU</text>
 <rect x="464.5" y="200.5" width="411" height="263" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="484" y="230" class="label">LANGUAGE DISTRIBUTION</text>
 <text x="856" y="230" class="label" text-anchor="end">7 DAYS</text>
 <path d="M 549 294 A 56 56 0 0 1 583.32 305.75" fill="none" stroke="#8B7CF6" stroke-width="14"/>
-<path d="M 585.15 307.23 A 56 56 0 0 1 595.97 319.51" fill="none" stroke="#5FA8F5" stroke-width="14"/>
-<path d="M 597.21 321.51 A 56 56 0 0 1 602.29 332.77" fill="none" stroke="#4FC1B2" stroke-width="14"/>
-<path d="M 602.96 335.02 A 56 56 0 0 1 604.92 347.06" fill="none" stroke="#E0B25C" stroke-width="14"/>
-<path d="M 605 349.4 A 56 56 0 0 1 603.85 361.27" fill="none" stroke="#E27C9A" stroke-width="14"/>
-<path d="M 603.33 363.56 A 56 56 0 1 1 546.65 294.05" fill="none" stroke="#484F58" stroke-width="14"/>
+<path d="M 585.14 307.23 A 56 56 0 0 1 595.97 319.51" fill="none" stroke="#5FA8F5" stroke-width="14"/>
+<path d="M 597.21 321.5 A 56 56 0 0 1 602.28 332.77" fill="none" stroke="#4FC1B2" stroke-width="14"/>
+<path d="M 602.96 335.02 A 56 56 0 0 1 604.92 347.05" fill="none" stroke="#E0B25C" stroke-width="14"/>
+<path d="M 605 349.39 A 56 56 0 0 1 603.85 361.3" fill="none" stroke="#E27C9A" stroke-width="14"/>
+<path d="M 603.33 363.58 A 56 56 0 1 1 546.65 294.05" fill="none" stroke="#484F58" stroke-width="14"/>
 <text x="549" y="356" class="center" text-anchor="middle" style="font-size:19px">46h 14m</text>
 <text x="549" y="372" class="center-sub" text-anchor="middle">TOTAL TIME</text>
 <circle cx="639" cy="287.5" r="4.5" fill="#8B7CF6"/>
@@ -277,13 +277,13 @@
 <rect x="24.5" y="998.5" width="851" height="59" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="44" y="1033" class="label">PROJECT MATURITY</text>
 <rect x="214" y="1024" width="211.54" height="8" rx="4" fill="#21262D"/>
-<rect x="214" y="1024" width="132.15" height="8" rx="4" fill="#8B7CF6"/>
-<rect x="348.15" y="1024" width="70.23" height="8" rx="4" fill="#5f57a5"/>
+<rect x="214" y="1024" width="126.99" height="8" rx="4" fill="#8B7CF6"/>
+<rect x="342.99" y="1024" width="75.39" height="8" rx="4" fill="#5f57a5"/>
 <rect x="420.38" y="1024" width="5.16" height="8" rx="4" fill="#424073"/>
 <circle cx="457.54" cy="1028" r="4" fill="#8B7CF6"/>
-<text x="467.54" y="1032" class="label">ACTIVE 26</text>
+<text x="467.54" y="1032" class="label">ACTIVE 25</text>
 <circle cx="564.04" cy="1028" r="4" fill="#5f57a5"/>
-<text x="574.04" y="1032" class="label">MAINTAINED 14</text>
+<text x="574.04" y="1032" class="label">MAINTAINED 15</text>
 <circle cx="707.02" cy="1028" r="4" fill="#424073"/>
 <text x="717.02" y="1032" class="label">EXPERIMENTAL 1</text>
 <text x="24" y="1094" class="sec">TECHNOLOGY ECOSYSTEM</text>
@@ -487,7 +487,7 @@
 <text x="478" y="2256" class="sub faint">Android bulk SMS tool on Flutter. Two-stage xlsx/csv parse…</text>
 <text x="24" y="2356" class="sec">DEVELOPMENT ACTIVITY</text>
 <line x1="231.17" y1="2352" x2="591.28" y2="2352" stroke="#30363D" stroke-width="1"/>
-<text x="876" y="2356" class="label" text-anchor="end">GITHUB COMMITS · 4 JUN — 3 DEC 2026</text>
+<text x="876" y="2356" class="label" text-anchor="end">GITHUB COMMITS · 5 JUN — 4 DEC 2026</text>
 <rect x="24.5" y="2376.5" width="539" height="213" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="44" y="2406" class="label">COMMIT ACTIVITY</text>
 <text x="544" y="2406" class="label" text-anchor="end">ALL ANALYZED REPOSITORIES</text>
@@ -495,7 +495,7 @@
 <rect x="78" y="2440" width="11" height="11" rx="2.5" fill="#161B22"/>
 <rect x="78" y="2454" width="11" height="11" rx="2.5" fill="#161B22"/>
 <rect x="78" y="2468" width="11" height="11" rx="2.5" fill="#161B22"/>
-<rect x="78" y="2482" width="11" height="11" rx="2.5" fill="#21262D"/>
+<rect x="78" y="2482" width="11" height="11" rx="2.5" fill="#161B22"/>
 <rect x="78" y="2496" width="11" height="11" rx="2.5" fill="#21262D"/>
 <rect x="78" y="2510" width="11" height="11" rx="2.5" fill="#21262D"/>
 <rect x="78" y="2524" width="11" height="11" rx="2.5" fill="#21262D"/>
@@ -683,6 +683,7 @@
 <rect x="442" y="2454" width="11" height="11" rx="2.5" fill="#21262D"/>
 <rect x="442" y="2468" width="11" height="11" rx="2.5" fill="#21262D"/>
 <rect x="442" y="2482" width="11" height="11" rx="2.5" fill="#21262D"/>
+<rect x="442" y="2496" width="11" height="11" rx="2.5" fill="#21262D"/>
 <text x="68" y="2449" class="heat" text-anchor="end">MON</text>
 <text x="68" y="2477" class="heat" text-anchor="end">WED</text>
 <text x="68" y="2505" class="heat" text-anchor="end">FRI</text>
@@ -700,7 +701,7 @@
 <text x="600" y="2472" class="sub">Last 90 days</text>
 <text x="856" y="2472" class="legend" text-anchor="end">356 commits</text>
 <text x="600" y="2500" class="sub">Active projects · 30 days</text>
-<text x="856" y="2500" class="legend" text-anchor="end">9</text>
+<text x="856" y="2500" class="legend" text-anchor="end">8</text>
 <text x="600" y="2528" class="sub">Longest streak</text>
 <text x="856" y="2528" class="legend" text-anchor="end">13 days</text>
 <text x="600" y="2556" class="sub">Most active</text>
