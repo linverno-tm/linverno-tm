@@ -80,18 +80,18 @@
 <path d="M 339.52 424 V 383.08 Q 339.52 378.08 344.52 378.08 H 363.19 Q 368.19 378.08 368.19 383.08 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
 <text x="353.86" y="370.08" class="val" text-anchor="middle">2h 19m</text>
 <text x="353.86" y="446" class="axis" text-anchor="middle">FRI</text>
-<path d="M 388.95 424 V 325.93 Q 388.95 320.93 393.95 320.93 H 412.62 Q 417.62 320.93 417.62 325.93 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
-<text x="403.29" y="312.93" class="val" text-anchor="middle">5h 13m</text>
+<path d="M 388.95 424 V 325.73 Q 388.95 320.73 393.95 320.73 H 412.62 Q 417.62 320.73 417.62 325.73 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
+<text x="403.29" y="312.73" class="val" text-anchor="middle">5h 14m</text>
 <text x="403.29" y="446" class="axis" text-anchor="middle">SAT</text>
 <rect x="464.5" y="200.5" width="411" height="263" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="484" y="230" class="label">LANGUAGE DISTRIBUTION</text>
 <text x="856" y="230" class="label" text-anchor="end">7 DAYS</text>
-<path d="M 549 294 A 56 56 0 0 1 574.68 300.23" fill="none" stroke="#8B7CF6" stroke-width="14"/>
-<path d="M 576.74 301.35 A 56 56 0 0 1 592.9 315.24" fill="none" stroke="#5FA8F5" stroke-width="14"/>
-<path d="M 594.32 317.11 A 56 56 0 0 1 602.49 333.43" fill="none" stroke="#4FC1B2" stroke-width="14"/>
-<path d="M 603.14 335.69 A 56 56 0 0 1 605 349.54" fill="none" stroke="#E0B25C" stroke-width="14"/>
-<path d="M 604.97 351.88 A 56 56 0 0 1 604.01 360.46" fill="none" stroke="#E27C9A" stroke-width="14"/>
-<path d="M 603.53 362.76 A 56 56 0 1 1 546.65 294.05" fill="none" stroke="#484F58" stroke-width="14"/>
+<path d="M 549 294 A 56 56 0 0 1 574.67 300.23" fill="none" stroke="#8B7CF6" stroke-width="14"/>
+<path d="M 576.73 301.35 A 56 56 0 0 1 592.89 315.22" fill="none" stroke="#5FA8F5" stroke-width="14"/>
+<path d="M 594.31 317.09 A 56 56 0 0 1 602.49 333.41" fill="none" stroke="#4FC1B2" stroke-width="14"/>
+<path d="M 603.13 335.66 A 56 56 0 0 1 605 349.51" fill="none" stroke="#E0B25C" stroke-width="14"/>
+<path d="M 604.97 351.85 A 56 56 0 0 1 604.02 360.43" fill="none" stroke="#E27C9A" stroke-width="14"/>
+<path d="M 603.54 362.72 A 56 56 0 1 1 546.65 294.05" fill="none" stroke="#484F58" stroke-width="14"/>
 <text x="549" y="356" class="center" text-anchor="middle" style="font-size:19px">27h 03m</text>
 <text x="549" y="372" class="center-sub" text-anchor="middle">TOTAL TIME</text>
 <circle cx="639" cy="287.5" r="4.5" fill="#8B7CF6"/>
@@ -487,7 +487,7 @@
 <text x="478" y="2256" class="sub faint">Android bulk SMS tool on Flutter. Two-stage xlsx/csv parse…</text>
 <text x="24" y="2356" class="sec">DEVELOPMENT ACTIVITY</text>
 <line x1="231.17" y1="2352" x2="591.28" y2="2352" stroke="#30363D" stroke-width="1"/>
-<text x="876" y="2356" class="label" text-anchor="end">GITHUB COMMITS · 6 JUN — 5 DEC 2026</text>
+<text x="876" y="2356" class="label" text-anchor="end">GITHUB COMMITS · 7 JUN — 6 DEC 2026</text>
 <rect x="24.5" y="2376.5" width="539" height="213" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="44" y="2406" class="label">COMMIT ACTIVITY</text>
 <text x="544" y="2406" class="label" text-anchor="end">ALL ANALYZED REPOSITORIES</text>
@@ -497,7 +497,7 @@
 <rect x="78" y="2468" width="11" height="11" rx="2.5" fill="#161B22"/>
 <rect x="78" y="2482" width="11" height="11" rx="2.5" fill="#161B22"/>
 <rect x="78" y="2496" width="11" height="11" rx="2.5" fill="#161B22"/>
-<rect x="78" y="2510" width="11" height="11" rx="2.5" fill="#21262D"/>
+<rect x="78" y="2510" width="11" height="11" rx="2.5" fill="#161B22"/>
 <rect x="78" y="2524" width="11" height="11" rx="2.5" fill="#21262D"/>
 <rect x="92" y="2440" width="11" height="11" rx="2.5" fill="#21262D"/>
 <rect x="92" y="2454" width="11" height="11" rx="2.5" fill="#21262D"/>
@@ -685,6 +685,7 @@
 <rect x="442" y="2482" width="11" height="11" rx="2.5" fill="#21262D"/>
 <rect x="442" y="2496" width="11" height="11" rx="2.5" fill="#21262D"/>
 <rect x="442" y="2510" width="11" height="11" rx="2.5" fill="#21262D"/>
+<rect x="442" y="2524" width="11" height="11" rx="2.5" fill="#21262D"/>
 <text x="68" y="2449" class="heat" text-anchor="end">MON</text>
 <text x="68" y="2477" class="heat" text-anchor="end">WED</text>
 <text x="68" y="2505" class="heat" text-anchor="end">FRI</text>
