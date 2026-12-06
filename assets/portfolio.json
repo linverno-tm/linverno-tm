@@ -731,20 +731,6 @@
   },
   {
    "kind": "private",
-   "title": "Experimental Project",
-   "category": "Experimental",
-   "platform": null,
-   "technologies": [
-    "JavaScript",
-    "Python",
-    "HTML"
-   ],
-   "capabilities": [],
-   "maturity": "Experimental",
-   "rank": 3.6
-  },
-  {
-   "kind": "private",
    "title": "Mobile Productivity App",
    "category": "Productivity",
    "platform": "Mobile",
@@ -893,6 +879,20 @@
    ],
    "maturity": "Maintained",
    "rank": 3
+  },
+  {
+   "kind": "private",
+   "title": "Experimental Project",
+   "category": "Experimental",
+   "platform": null,
+   "technologies": [
+    "JavaScript",
+    "Python",
+    "HTML"
+   ],
+   "capabilities": [],
+   "maturity": "Experimental",
+   "rank": 2.6
   },
   {
    "kind": "public",
