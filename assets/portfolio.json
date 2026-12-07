@@ -50,34 +50,6 @@
    "rank": 8.4
   },
   {
-   "kind": "private",
-   "title": "Retail Operations Platform",
-   "category": "Business Software",
-   "platform": "Web",
-   "technologies": [
-    "Python",
-    "HTML",
-    "CSS",
-    "PowerShell",
-    "Flask"
-   ],
-   "capabilities": [
-    "Authentication",
-    "Sales & POS",
-    "Customer management",
-    "ERP integration",
-    "Reporting & analytics",
-    "Excel & PDF processing",
-    "Bank statement processing",
-    "Accounting & invoicing",
-    "AI integration",
-    "Browser automation & scraping",
-    "Scheduled jobs"
-   ],
-   "maturity": "Active",
-   "rank": 7.2
-  },
-  {
    "kind": "public",
    "name": "task-manager",
    "description": "Offline-first Cupertino task manager on Flutter. Firestore and SQLite sit behind one service layer, sync reconciles on connectivity change, connectivity confirmed by DNS rather than interface state.",
@@ -163,6 +135,34 @@
    ],
    "maturity": "Active",
    "rank": 6.6
+  },
+  {
+   "kind": "private",
+   "title": "Retail Operations Platform",
+   "category": "Business Software",
+   "platform": "Web",
+   "technologies": [
+    "Python",
+    "HTML",
+    "CSS",
+    "PowerShell",
+    "Flask"
+   ],
+   "capabilities": [
+    "Authentication",
+    "Sales & POS",
+    "Customer management",
+    "ERP integration",
+    "Reporting & analytics",
+    "Excel & PDF processing",
+    "Bank statement processing",
+    "Accounting & invoicing",
+    "AI integration",
+    "Browser automation & scraping",
+    "Scheduled jobs"
+   ],
+   "maturity": "Maintained",
+   "rank": 6.2
   },
   {
    "kind": "public",
@@ -319,29 +319,6 @@
    "capabilities": [
     "Inventory management",
     "Sales & POS"
-   ],
-   "maturity": "Active",
-   "rank": 5.4
-  },
-  {
-   "kind": "public",
-   "name": "invoice-to-smartpos",
-   "description": "Hisob-faktura .xls fayllarini SmartPOS product_list Excel formatiga aylantiruvchi desktop dastur",
-   "url": "https://github.com/linverno-tm/invoice-to-smartpos",
-   "stars": 0,
-   "forks": 0,
-   "category": "Business Software",
-   "platform": "Desktop",
-   "technologies": [
-    "Python"
-   ],
-   "capabilities": [
-    "Sales & POS",
-    "ERP integration",
-    "Excel & PDF processing",
-    "Accounting & invoicing",
-    "Desktop packaging",
-    "Desktop UI"
    ],
    "maturity": "Active",
    "rank": 5.4
@@ -566,6 +543,29 @@
     "Desktop packaging"
    ],
    "maturity": "Active",
+   "rank": 4.4
+  },
+  {
+   "kind": "public",
+   "name": "invoice-to-smartpos",
+   "description": "Hisob-faktura .xls fayllarini SmartPOS product_list Excel formatiga aylantiruvchi desktop dastur",
+   "url": "https://github.com/linverno-tm/invoice-to-smartpos",
+   "stars": 0,
+   "forks": 0,
+   "category": "Business Software",
+   "platform": "Desktop",
+   "technologies": [
+    "Python"
+   ],
+   "capabilities": [
+    "Sales & POS",
+    "ERP integration",
+    "Excel & PDF processing",
+    "Accounting & invoicing",
+    "Desktop packaging",
+    "Desktop UI"
+   ],
+   "maturity": "Maintained",
    "rank": 4.4
   },
   {
@@ -1459,11 +1459,11 @@
  "maturity": [
   {
    "name": "Active",
-   "count": 25
+   "count": 23
   },
   {
    "name": "Maintained",
-   "count": 15
+   "count": 17
   },
   {
    "name": "Experimental",
