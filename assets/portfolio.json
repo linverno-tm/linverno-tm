@@ -2,7 +2,7 @@
  "login": "linverno-tm",
  "mode": "private",
  "partial": false,
- "generatedAt": "2026-12-07",
+ "generatedAt": "2026-12-08",
  "counts": {
   "repositories": 45,
   "projects": 41,
@@ -1471,13 +1471,9 @@
   }
  ],
  "activity": {
-  "windowStart": "2026-06-08",
-  "windowEnd": "2026-12-07",
+  "windowStart": "2026-06-09",
+  "windowEnd": "2026-12-08",
   "days": [
-   {
-    "date": "2026-06-08",
-    "count": 0
-   },
    {
     "date": "2026-06-09",
     "count": 0
@@ -2204,14 +2200,18 @@
    },
    {
     "date": "2026-12-07",
+    "count": 4
+   },
+   {
+    "date": "2026-12-08",
     "count": 0
    }
   ],
-  "total": 422,
-  "last90": 345,
+  "total": 426,
+  "last90": 325,
   "activeProjects30": 6,
   "longestStreak": 13,
-  "currentStreak": 0,
+  "currentStreak": 1,
   "mostActive": {
    "kind": "public",
    "name": "bank-statement-cleaner",
