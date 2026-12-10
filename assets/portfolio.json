@@ -2,7 +2,7 @@
  "login": "linverno-tm",
  "mode": "private",
  "partial": false,
- "generatedAt": "2026-12-09",
+ "generatedAt": "2026-12-10",
  "counts": {
   "repositories": 45,
   "projects": 41,
@@ -1473,13 +1473,9 @@
   }
  ],
  "activity": {
-  "windowStart": "2026-06-10",
-  "windowEnd": "2026-12-09",
+  "windowStart": "2026-06-11",
+  "windowEnd": "2026-12-10",
   "days": [
-   {
-    "date": "2026-06-10",
-    "count": 0
-   },
    {
     "date": "2026-06-11",
     "count": 0
@@ -2207,13 +2203,17 @@
    {
     "date": "2026-12-09",
     "count": 0
+   },
+   {
+    "date": "2026-12-10",
+    "count": 0
    }
   ],
   "total": 457,
-  "last90": 348,
-  "activeProjects30": 8,
+  "last90": 316,
+  "activeProjects30": 7,
   "longestStreak": 13,
-  "currentStreak": 2,
+  "currentStreak": 0,
   "mostActive": {
    "kind": "public",
    "name": "hamkor-savdo-site",
