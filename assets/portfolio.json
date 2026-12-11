@@ -2,7 +2,7 @@
  "login": "linverno-tm",
  "mode": "private",
  "partial": false,
- "generatedAt": "2026-12-10",
+ "generatedAt": "2026-12-11",
  "counts": {
   "repositories": 45,
   "projects": 41,
@@ -822,23 +822,6 @@
   },
   {
    "kind": "public",
-   "name": "shuxrat-ogli-site",
-   "description": "Shuxrat o'g'li (Baraka hamkor parranda XK) brend sayti — namuna",
-   "url": "https://github.com/linverno-tm/shuxrat-ogli-site",
-   "stars": 0,
-   "forks": 0,
-   "category": "Web Applications",
-   "platform": "Web",
-   "technologies": [
-    "JavaScript",
-    "CSS"
-   ],
-   "capabilities": [],
-   "maturity": "Active",
-   "rank": 3.4
-  },
-  {
-   "kind": "public",
    "name": "starmix-site",
    "description": "STARMIX — zargarlik asbob-uskunalari (yangi sayt)",
    "url": "https://github.com/linverno-tm/starmix-site",
@@ -914,6 +897,23 @@
    ],
    "maturity": "Maintained",
    "rank": 2.6
+  },
+  {
+   "kind": "public",
+   "name": "shuxrat-ogli-site",
+   "description": "Shuxrat o'g'li (Baraka hamkor parranda XK) brend sayti — namuna",
+   "url": "https://github.com/linverno-tm/shuxrat-ogli-site",
+   "stars": 0,
+   "forks": 0,
+   "category": "Web Applications",
+   "platform": "Web",
+   "technologies": [
+    "JavaScript",
+    "CSS"
+   ],
+   "capabilities": [],
+   "maturity": "Maintained",
+   "rank": 2.4
   }
  ],
  "categories": [
@@ -1461,11 +1461,11 @@
  "maturity": [
   {
    "name": "Active",
-   "count": 23
+   "count": 22
   },
   {
    "name": "Maintained",
-   "count": 17
+   "count": 18
   },
   {
    "name": "Experimental",
@@ -1473,13 +1473,9 @@
   }
  ],
  "activity": {
-  "windowStart": "2026-06-11",
-  "windowEnd": "2026-12-10",
+  "windowStart": "2026-06-12",
+  "windowEnd": "2026-12-11",
   "days": [
-   {
-    "date": "2026-06-11",
-    "count": 0
-   },
    {
     "date": "2026-06-12",
     "count": 0
@@ -2206,6 +2202,10 @@
    },
    {
     "date": "2026-12-10",
+    "count": 0
+   },
+   {
+    "date": "2026-12-11",
     "count": 0
    }
   ],
