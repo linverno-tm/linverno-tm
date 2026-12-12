@@ -2,7 +2,7 @@
  "login": "linverno-tm",
  "mode": "private",
  "partial": false,
- "generatedAt": "2026-12-11",
+ "generatedAt": "2026-12-12",
  "counts": {
   "repositories": 45,
   "projects": 41,
@@ -550,25 +550,6 @@
    "rank": 4.4
   },
   {
-   "kind": "private",
-   "title": "Windows Desktop Tool",
-   "category": "Desktop Applications",
-   "platform": "Desktop",
-   "technologies": [
-    "JavaScript",
-    "Python",
-    "HTML",
-    "CSS",
-    "PowerShell"
-   ],
-   "capabilities": [
-    "AI integration",
-    "Desktop packaging"
-   ],
-   "maturity": "Active",
-   "rank": 4.4
-  },
-  {
    "kind": "public",
    "name": "invoice-to-smartpos",
    "description": "Hisob-faktura .xls fayllarini SmartPOS product_list Excel formatiga aylantiruvchi desktop dastur",
@@ -821,6 +802,25 @@
    "rank": 3.4
   },
   {
+   "kind": "private",
+   "title": "Windows Desktop Tool",
+   "category": "Desktop Applications",
+   "platform": "Desktop",
+   "technologies": [
+    "JavaScript",
+    "Python",
+    "HTML",
+    "CSS",
+    "PowerShell"
+   ],
+   "capabilities": [
+    "AI integration",
+    "Desktop packaging"
+   ],
+   "maturity": "Maintained",
+   "rank": 3.4
+  },
+  {
    "kind": "public",
    "name": "starmix-site",
    "description": "STARMIX — zargarlik asbob-uskunalari (yangi sayt)",
@@ -831,18 +831,6 @@
    "platform": "Web",
    "technologies": [
     "HTML"
-   ],
-   "capabilities": [],
-   "maturity": "Active",
-   "rank": 3.2
-  },
-  {
-   "kind": "private",
-   "title": "Software Project III",
-   "category": null,
-   "platform": null,
-   "technologies": [
-    "Python"
    ],
    "capabilities": [],
    "maturity": "Active",
@@ -914,6 +902,18 @@
    "capabilities": [],
    "maturity": "Maintained",
    "rank": 2.4
+  },
+  {
+   "kind": "private",
+   "title": "Software Project III",
+   "category": null,
+   "platform": null,
+   "technologies": [
+    "Python"
+   ],
+   "capabilities": [],
+   "maturity": "Maintained",
+   "rank": 2.2
   }
  ],
  "categories": [
@@ -1461,11 +1461,11 @@
  "maturity": [
   {
    "name": "Active",
-   "count": 22
+   "count": 20
   },
   {
    "name": "Maintained",
-   "count": 18
+   "count": 20
   },
   {
    "name": "Experimental",
@@ -1473,13 +1473,9 @@
   }
  ],
  "activity": {
-  "windowStart": "2026-06-12",
-  "windowEnd": "2026-12-11",
+  "windowStart": "2026-06-13",
+  "windowEnd": "2026-12-12",
   "days": [
-   {
-    "date": "2026-06-12",
-    "count": 0
-   },
    {
     "date": "2026-06-13",
     "count": 0
@@ -2207,11 +2203,15 @@
    {
     "date": "2026-12-11",
     "count": 0
+   },
+   {
+    "date": "2026-12-12",
+    "count": 0
    }
   ],
   "total": 457,
-  "last90": 316,
-  "activeProjects30": 7,
+  "last90": 308,
+  "activeProjects30": 4,
   "longestStreak": 13,
   "currentStreak": 0,
   "mostActive": {
