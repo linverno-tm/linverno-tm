@@ -2,7 +2,7 @@
  "login": "linverno-tm",
  "mode": "private",
  "partial": false,
- "generatedAt": "2026-12-12",
+ "generatedAt": "2026-12-13",
  "counts": {
   "repositories": 45,
   "projects": 41,
@@ -698,22 +698,6 @@
   },
   {
    "kind": "private",
-   "title": "Software Project II",
-   "category": null,
-   "platform": null,
-   "technologies": [
-    "Python",
-    "PowerShell"
-   ],
-   "capabilities": [
-    "Push notifications",
-    "SMS & messaging"
-   ],
-   "maturity": "Active",
-   "rank": 3.8
-  },
-  {
-   "kind": "private",
    "title": "Mobile Productivity App",
    "category": "Productivity",
    "platform": "Mobile",
@@ -852,6 +836,22 @@
    ],
    "maturity": "Maintained",
    "rank": 3
+  },
+  {
+   "kind": "private",
+   "title": "Software Project II",
+   "category": null,
+   "platform": null,
+   "technologies": [
+    "Python",
+    "PowerShell"
+   ],
+   "capabilities": [
+    "Push notifications",
+    "SMS & messaging"
+   ],
+   "maturity": "Maintained",
+   "rank": 2.8
   },
   {
    "kind": "private",
@@ -1461,11 +1461,11 @@
  "maturity": [
   {
    "name": "Active",
-   "count": 20
+   "count": 19
   },
   {
    "name": "Maintained",
-   "count": 20
+   "count": 21
   },
   {
    "name": "Experimental",
@@ -1473,13 +1473,9 @@
   }
  ],
  "activity": {
-  "windowStart": "2026-06-13",
-  "windowEnd": "2026-12-12",
+  "windowStart": "2026-06-14",
+  "windowEnd": "2026-12-13",
   "days": [
-   {
-    "date": "2026-06-13",
-    "count": 0
-   },
    {
     "date": "2026-06-14",
     "count": 0
@@ -2207,10 +2203,14 @@
    {
     "date": "2026-12-12",
     "count": 0
+   },
+   {
+    "date": "2026-12-13",
+    "count": 0
    }
   ],
   "total": 457,
-  "last90": 308,
+  "last90": 306,
   "activeProjects30": 4,
   "longestStreak": 13,
   "currentStreak": 0,
