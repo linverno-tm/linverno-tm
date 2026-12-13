@@ -278,13 +278,13 @@
 <rect x="24.5" y="998.5" width="851" height="59" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="44" y="1033" class="label">PROJECT MATURITY</text>
 <rect x="214" y="1024" width="211.54" height="8" rx="4" fill="#21262D"/>
-<rect x="214" y="1024" width="96.03" height="8" rx="4" fill="#8B7CF6"/>
-<rect x="312.03" y="1024" width="106.35" height="8" rx="4" fill="#5f57a5"/>
+<rect x="214" y="1024" width="90.87" height="8" rx="4" fill="#8B7CF6"/>
+<rect x="306.87" y="1024" width="111.51" height="8" rx="4" fill="#5f57a5"/>
 <rect x="420.38" y="1024" width="5.16" height="8" rx="4" fill="#424073"/>
 <circle cx="457.54" cy="1028" r="4" fill="#8B7CF6"/>
-<text x="467.54" y="1032" class="label">ACTIVE 19</text>
+<text x="467.54" y="1032" class="label">ACTIVE 18</text>
 <circle cx="564.04" cy="1028" r="4" fill="#5f57a5"/>
-<text x="574.04" y="1032" class="label">MAINTAINED 21</text>
+<text x="574.04" y="1032" class="label">MAINTAINED 22</text>
 <circle cx="707.02" cy="1028" r="4" fill="#424073"/>
 <text x="717.02" y="1032" class="label">EXPERIMENTAL 1</text>
 <text x="24" y="1094" class="sec">TECHNOLOGY ECOSYSTEM</text>
@@ -438,18 +438,18 @@
 <text x="478" y="1879" class="name">task-manager</text>
 <text x="478" y="1895" class="sub">Flutter · Provider · SQLite · Firebase · Cloud Firestore</text>
 <text x="478" y="1910" class="sub faint">Offline-first Cupertino task manager on Flutter. Firestore…</text>
-<text x="856" y="1930.5" class="mat" text-anchor="end">ACTIVE</text>
-<rect x="731.12" y="1920" width="60.84" height="15" rx="3" fill="none" stroke="#30363D"/>
-<text x="761.54" y="1930.5" class="tag" text-anchor="middle">PRIVATE</text>
-<text x="478" y="1931" class="name">Productivity Application</text>
-<text x="478" y="1947" class="sub">Python</text>
-<text x="478" y="1962" class="sub faint">Desktop packaging · Task &amp; schedule management</text>
+<text x="856" y="1930.5" class="mat" text-anchor="end">MAINTAINED</text>
+<rect x="699.76" y="1920" width="60.84" height="15" rx="3" fill="none" stroke="#30363D"/>
+<text x="730.18" y="1930.5" class="tag" text-anchor="middle">PRIVATE</text>
+<text x="478" y="1931" class="name">Mobile Productivity App</text>
+<text x="478" y="1947" class="sub">Flutter · Provider · Firebase · Cloud Firestore · Dart</text>
+<text x="478" y="1962" class="sub faint">Offline-first sync · Push notifications · Real-time updates</text>
 <text x="856" y="1982.5" class="mat" text-anchor="end">MAINTAINED</text>
 <rect x="699.76" y="1972" width="60.84" height="15" rx="3" fill="none" stroke="#30363D"/>
 <text x="730.18" y="1982.5" class="tag" text-anchor="middle">PRIVATE</text>
-<text x="478" y="1983" class="name">Mobile Productivity App</text>
-<text x="478" y="1999" class="sub">Flutter · Provider · Firebase · Cloud Firestore · Dart</text>
-<text x="478" y="2014" class="sub faint">Offline-first sync · Push notifications · Real-time updates</text>
+<text x="478" y="1983" class="name">Productivity Application</text>
+<text x="478" y="1999" class="sub">Python</text>
+<text x="478" y="2014" class="sub faint">Desktop packaging · Task &amp; schedule management</text>
 <rect x="24.5" y="2116.5" width="417" height="203" rx="10" fill="#161B22" stroke="#30363D"/>
 <circle cx="48" cy="2141" r="4" fill="#484F58"/>
 <text x="58" y="2145" class="label">OTHER PROJECTS</text>

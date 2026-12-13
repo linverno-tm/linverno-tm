@@ -682,22 +682,6 @@
   },
   {
    "kind": "private",
-   "title": "Productivity Application",
-   "category": "Productivity",
-   "platform": null,
-   "technologies": [
-    "Python",
-    "HTML"
-   ],
-   "capabilities": [
-    "Desktop packaging",
-    "Task & schedule management"
-   ],
-   "maturity": "Active",
-   "rank": 3.8
-  },
-  {
-   "kind": "private",
    "title": "Mobile Productivity App",
    "category": "Productivity",
    "platform": "Mobile",
@@ -836,6 +820,22 @@
    ],
    "maturity": "Maintained",
    "rank": 3
+  },
+  {
+   "kind": "private",
+   "title": "Productivity Application",
+   "category": "Productivity",
+   "platform": null,
+   "technologies": [
+    "Python",
+    "HTML"
+   ],
+   "capabilities": [
+    "Desktop packaging",
+    "Task & schedule management"
+   ],
+   "maturity": "Maintained",
+   "rank": 2.8
   },
   {
    "kind": "private",
@@ -1461,11 +1461,11 @@
  "maturity": [
   {
    "name": "Active",
-   "count": 19
+   "count": 18
   },
   {
    "name": "Maintained",
-   "count": 21
+   "count": 22
   },
   {
    "name": "Experimental",
