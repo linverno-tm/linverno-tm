@@ -2,22 +2,18 @@
  "login": "linverno-tm",
  "mode": "private",
  "partial": false,
- "generatedAt": "2026-12-14",
+ "generatedAt": "2026-12-15",
  "counts": {
   "repositories": 45,
   "projects": 41,
-  "public": 20,
-  "private": 21,
+  "public": 19,
+  "private": 22,
   "excluded": 4
  },
  "projects": [
   {
-   "kind": "public",
-   "name": "hamkor-savdo-site",
-   "description": "HAMKOR SAVDO — Andijon viloyatidagi 4 filialli savdo tarmogi uchun brend sayti (Next.js, statik eksport)",
-   "url": "https://github.com/linverno-tm/hamkor-savdo-site",
-   "stars": 0,
-   "forks": 0,
+   "kind": "private",
+   "title": "Web Dashboard",
    "category": "Web Applications",
    "platform": "Web",
    "technologies": [
@@ -424,24 +420,6 @@
   },
   {
    "kind": "public",
-   "name": "shuxrat-ogli-v2",
-   "description": "",
-   "url": "https://github.com/linverno-tm/shuxrat-ogli-v2",
-   "stars": 0,
-   "forks": 0,
-   "category": "Web Applications",
-   "platform": "Web",
-   "technologies": [
-    "JavaScript",
-    "HTML",
-    "CSS"
-   ],
-   "capabilities": [],
-   "maturity": "Active",
-   "rank": 4.6
-  },
-  {
-   "kind": "public",
    "name": "oltinkol-zona",
    "description": "Andijon Charm-Poyabzal Markazi — Oltinko'l charm-poyabzal zonasi rasmiy sayti: https://andijoncharmpoyabzal.uz",
    "url": "https://github.com/linverno-tm/oltinkol-zona",
@@ -456,6 +434,24 @@
    "capabilities": [
     "CI/CD pipelines"
    ],
+   "maturity": "Active",
+   "rank": 4.6
+  },
+  {
+   "kind": "public",
+   "name": "shuxrat-ogli-v2",
+   "description": "",
+   "url": "https://github.com/linverno-tm/shuxrat-ogli-v2",
+   "stars": 0,
+   "forks": 0,
+   "category": "Web Applications",
+   "platform": "Web",
+   "technologies": [
+    "JavaScript",
+    "HTML",
+    "CSS"
+   ],
+   "capabilities": [],
    "maturity": "Active",
    "rank": 4.6
   },
@@ -921,8 +917,8 @@
    "name": "Web Applications",
    "domain": false,
    "count": 22,
-   "public": 12,
-   "private": 10,
+   "public": 11,
+   "private": 11,
    "technologies": [
     "JavaScript",
     "React",
@@ -1082,8 +1078,8 @@
    "name": "Games",
    "domain": true,
    "count": 4,
-   "public": 2,
-   "private": 2,
+   "public": 1,
+   "private": 3,
    "technologies": [
     "Flame",
     "Flutter",
@@ -1382,17 +1378,17 @@
  "pairs": [
   {
    "a": "REST APIs",
-   "b": "Telegram Bot API",
-   "count": 2
-  },
-  {
-   "a": "REST APIs",
    "b": "SQLite",
    "count": 2
   },
   {
    "a": "React",
    "b": "SQLite",
+   "count": 2
+  },
+  {
+   "a": "REST APIs",
+   "b": "Telegram Bot API",
    "count": 2
   }
  ],
@@ -1473,13 +1469,9 @@
   }
  ],
  "activity": {
-  "windowStart": "2026-06-15",
-  "windowEnd": "2026-12-14",
+  "windowStart": "2026-06-16",
+  "windowEnd": "2026-12-15",
   "days": [
-   {
-    "date": "2026-06-15",
-    "count": 0
-   },
    {
     "date": "2026-06-16",
     "count": 0
@@ -2207,17 +2199,20 @@
    {
     "date": "2026-12-14",
     "count": 0
+   },
+   {
+    "date": "2026-12-15",
+    "count": 7
    }
   ],
-  "total": 457,
-  "last90": 304,
-  "activeProjects30": 4,
+  "total": 464,
+  "last90": 311,
+  "activeProjects30": 6,
   "longestStreak": 13,
-  "currentStreak": 0,
+  "currentStreak": 1,
   "mostActive": {
-   "kind": "public",
-   "name": "hamkor-savdo-site",
-   "commits": 72
+   "kind": "private",
+   "commits": 74
   }
  }
 }
