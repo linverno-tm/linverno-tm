@@ -457,24 +457,6 @@
   },
   {
    "kind": "public",
-   "name": "promix-uz",
-   "description": "PROMIX O'zbekiston — sayt namunasi",
-   "url": "https://github.com/linverno-tm/promix-uz",
-   "stars": 0,
-   "forks": 0,
-   "category": "Web Applications",
-   "platform": "Web",
-   "technologies": [
-    "JavaScript",
-    "HTML",
-    "CSS"
-   ],
-   "capabilities": [],
-   "maturity": "Active",
-   "rank": 4.6
-  },
-  {
-   "kind": "public",
    "name": "workforce-os",
    "description": "",
    "url": "https://github.com/linverno-tm/workforce-os",
@@ -675,6 +657,24 @@
    "capabilities": [],
    "maturity": "Active",
    "rank": 3.8
+  },
+  {
+   "kind": "public",
+   "name": "promix-uz",
+   "description": "PROMIX O'zbekiston — sayt namunasi",
+   "url": "https://github.com/linverno-tm/promix-uz",
+   "stars": 0,
+   "forks": 0,
+   "category": "Web Applications",
+   "platform": "Web",
+   "technologies": [
+    "JavaScript",
+    "HTML",
+    "CSS"
+   ],
+   "capabilities": [],
+   "maturity": "Maintained",
+   "rank": 3.6
   },
   {
    "kind": "private",
@@ -1457,11 +1457,11 @@
  "maturity": [
   {
    "name": "Active",
-   "count": 18
+   "count": 17
   },
   {
    "name": "Maintained",
-   "count": 22
+   "count": 23
   },
   {
    "name": "Experimental",
