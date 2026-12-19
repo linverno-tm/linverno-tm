@@ -85,17 +85,17 @@
 <rect x="464.5" y="200.5" width="411" height="263" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="484" y="230" class="label">LANGUAGE DISTRIBUTION</text>
 <text x="856" y="230" class="label" text-anchor="end">7 DAYS</text>
-<path d="M 549 294 A 56 56 0 0 1 570.69 298.37" fill="none" stroke="#8B7CF6" stroke-width="14"/>
-<path d="M 572.83 299.32 A 56 56 0 0 1 582.02 304.77" fill="none" stroke="#5FA8F5" stroke-width="14"/>
-<path d="M 583.88 306.19 A 56 56 0 0 1 591.02 312.99" fill="none" stroke="#4FC1B2" stroke-width="14"/>
-<path d="M 592.54 314.78 A 56 56 0 0 1 596.5 320.33" fill="none" stroke="#E0B25C" stroke-width="14"/>
-<path d="M 597.7 322.35 A 56 56 0 0 1 600.62 328.28" fill="none" stroke="#E27C9A" stroke-width="14"/>
-<path d="M 601.48 330.46 A 56 56 0 1 1 546.65 294.05" fill="none" stroke="#484F58" stroke-width="14"/>
+<path d="M 549 294 A 56 56 0 0 1 571.03 298.51" fill="none" stroke="#8B7CF6" stroke-width="14"/>
+<path d="M 573.16 299.48 A 56 56 0 0 1 582.32 304.99" fill="none" stroke="#5FA8F5" stroke-width="14"/>
+<path d="M 584.17 306.42 A 56 56 0 0 1 591.25 313.25" fill="none" stroke="#4FC1B2" stroke-width="14"/>
+<path d="M 592.76 315.05 A 56 56 0 0 1 596.69 320.65" fill="none" stroke="#E0B25C" stroke-width="14"/>
+<path d="M 597.88 322.67 A 56 56 0 0 1 600.76 328.62" fill="none" stroke="#E27C9A" stroke-width="14"/>
+<path d="M 601.61 330.81 A 56 56 0 1 1 546.65 294.05" fill="none" stroke="#484F58" stroke-width="14"/>
 <text x="549" y="356" class="center" text-anchor="middle" style="font-size:19px">82h 18m</text>
 <text x="549" y="372" class="center-sub" text-anchor="middle">TOTAL TIME</text>
 <circle cx="639" cy="287.5" r="4.5" fill="#8B7CF6"/>
 <text x="652" y="292" class="legend">Markdown</text>
-<text x="856" y="292" class="meta" text-anchor="end">5h 26m · 6.6%</text>
+<text x="856" y="292" class="meta" text-anchor="end">5h 31m · 6.7%</text>
 <circle cx="639" cy="312.5" r="4.5" fill="#5FA8F5"/>
 <text x="652" y="317" class="legend">TypeScript</text>
 <text x="856" y="317" class="meta" text-anchor="end">2h 36m · 3.2%</text>
@@ -110,7 +110,7 @@
 <text x="856" y="392" class="meta" text-anchor="end">1h 37m · 2.0%</text>
 <circle cx="639" cy="412.5" r="4.5" fill="#484F58"/>
 <text x="652" y="417" class="legend dim">Other</text>
-<text x="856" y="417" class="meta" text-anchor="end">68h 35m · 83.3%</text>
+<text x="856" y="417" class="meta" text-anchor="end">68h 30m · 83.2%</text>
 <rect x="24.5" y="480.5" width="391" height="257" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="44" y="510" class="label">CODING HOURS HEATMAP</text>
 <text x="396" y="510" class="label" text-anchor="end">HOUR OF DAY</text>
@@ -219,7 +219,7 @@
 <rect x="432.5" y="480.5" width="443" height="257" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="452" y="510" class="label">CODING INSIGHTS</text>
 <text x="452" y="540" class="label">MOST USED LANGUAGE</text>
-<text x="452" y="562" class="ins">Markdown<tspan class="ins-sub"> · 5h 26m</tspan></text>
+<text x="452" y="562" class="ins">Markdown<tspan class="ins-sub"> · 5h 31m</tspan></text>
 <text x="654" y="540" class="label">MOST PRODUCTIVE DAY</text>
 <text x="654" y="562" class="ins">Sunday<tspan class="ins-sub"> · 16h 04m</tspan></text>
 <text x="452" y="602" class="label">DAILY AVERAGE</text>
