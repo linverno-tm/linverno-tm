@@ -736,20 +736,6 @@
   },
   {
    "kind": "private",
-   "title": "Web Platform II",
-   "category": "Web Applications",
-   "platform": "Web",
-   "technologies": [
-    "HTML"
-   ],
-   "capabilities": [
-    "Maps & geolocation"
-   ],
-   "maturity": "Active",
-   "rank": 3.4
-  },
-  {
-   "kind": "private",
    "title": "Windows Desktop Tool",
    "category": "Desktop Applications",
    "platform": "Desktop",
@@ -864,6 +850,20 @@
    ],
    "maturity": "Maintained",
    "rank": 2.6
+  },
+  {
+   "kind": "private",
+   "title": "Web Platform II",
+   "category": "Web Applications",
+   "platform": "Web",
+   "technologies": [
+    "HTML"
+   ],
+   "capabilities": [
+    "Maps & geolocation"
+   ],
+   "maturity": "Maintained",
+   "rank": 2.4
   },
   {
    "kind": "public",
@@ -1457,11 +1457,11 @@
  "maturity": [
   {
    "name": "Active",
-   "count": 16
+   "count": 15
   },
   {
    "name": "Maintained",
-   "count": 24
+   "count": 25
   },
   {
    "name": "Experimental",
