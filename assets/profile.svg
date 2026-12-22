@@ -88,11 +88,11 @@
 <text x="484" y="230" class="label">LANGUAGE DISTRIBUTION</text>
 <text x="856" y="230" class="label" text-anchor="end">7 DAYS</text>
 <path d="M 549 294 A 56 56 0 0 1 570.57 298.32" fill="none" stroke="#8B7CF6" stroke-width="14"/>
-<path d="M 572.72 299.27 A 56 56 0 0 1 585.33 307.38" fill="none" stroke="#5FA8F5" stroke-width="14"/>
-<path d="M 587.08 308.94 A 56 56 0 0 1 591.48 313.52" fill="none" stroke="#4FC1B2" stroke-width="14"/>
-<path d="M 592.97 315.33 A 56 56 0 0 1 596.46 320.28" fill="none" stroke="#E0B25C" stroke-width="14"/>
-<path d="M 597.66 322.29 A 56 56 0 0 1 600.18 327.27" fill="none" stroke="#E27C9A" stroke-width="14"/>
-<path d="M 601.09 329.44 A 56 56 0 1 1 546.65 294.05" fill="none" stroke="#484F58" stroke-width="14"/>
+<path d="M 572.72 299.27 A 56 56 0 0 1 585.3 307.36" fill="none" stroke="#5FA8F5" stroke-width="14"/>
+<path d="M 587.06 308.92 A 56 56 0 0 1 591.47 313.49" fill="none" stroke="#4FC1B2" stroke-width="14"/>
+<path d="M 592.96 315.3 A 56 56 0 0 1 596.45 320.25" fill="none" stroke="#E0B25C" stroke-width="14"/>
+<path d="M 597.65 322.27 A 56 56 0 0 1 600.17 327.25" fill="none" stroke="#E27C9A" stroke-width="14"/>
+<path d="M 601.08 329.41 A 56 56 0 1 1 546.65 294.05" fill="none" stroke="#484F58" stroke-width="14"/>
 <text x="549" y="356" class="center" text-anchor="middle" style="font-size:19px">88h 06m</text>
 <text x="549" y="372" class="center-sub" text-anchor="middle">TOTAL TIME</text>
 <circle cx="639" cy="287.5" r="4.5" fill="#8B7CF6"/>
@@ -100,7 +100,7 @@
 <text x="856" y="292" class="meta" text-anchor="end">5h 47m · 6.6%</text>
 <circle cx="639" cy="312.5" r="4.5" fill="#5FA8F5"/>
 <text x="652" y="317" class="legend">Bash</text>
-<text x="856" y="317" class="meta" text-anchor="end">3h 55m · 4.5%</text>
+<text x="856" y="317" class="meta" text-anchor="end">3h 55m · 4.4%</text>
 <circle cx="639" cy="337.5" r="4.5" fill="#4FC1B2"/>
 <text x="652" y="342" class="legend">TypeScript</text>
 <text x="856" y="342" class="meta" text-anchor="end">1h 39m · 1.9%</text>
@@ -488,11 +488,11 @@
 <text x="478" y="2256" class="sub faint">Android bulk SMS tool on Flutter. Two-stage xlsx/csv parse…</text>
 <text x="24" y="2356" class="sec">DEVELOPMENT ACTIVITY</text>
 <line x1="231.17" y1="2352" x2="574.8" y2="2352" stroke="#30363D" stroke-width="1"/>
-<text x="876" y="2356" class="label" text-anchor="end">GITHUB COMMITS · 22 JUN — 21 DEC 2026</text>
+<text x="876" y="2356" class="label" text-anchor="end">GITHUB COMMITS · 23 JUN — 22 DEC 2026</text>
 <rect x="24.5" y="2376.5" width="539" height="213" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="44" y="2406" class="label">COMMIT ACTIVITY</text>
 <text x="544" y="2406" class="label" text-anchor="end">ALL ANALYZED REPOSITORIES</text>
-<rect x="78" y="2440" width="11" height="11" rx="2.5" fill="#21262D"/>
+<rect x="78" y="2440" width="11" height="11" rx="2.5" fill="#161B22"/>
 <rect x="78" y="2454" width="11" height="11" rx="2.5" fill="#21262D"/>
 <rect x="78" y="2468" width="11" height="11" rx="2.5" fill="#21262D"/>
 <rect x="78" y="2482" width="11" height="11" rx="2.5" fill="#21262D"/>
@@ -681,6 +681,7 @@
 <rect x="428" y="2510" width="11" height="11" rx="2.5" fill="#21262D"/>
 <rect x="428" y="2524" width="11" height="11" rx="2.5" fill="#21262D"/>
 <rect x="442" y="2440" width="11" height="11" rx="2.5" fill="#21262D"/>
+<rect x="442" y="2454" width="11" height="11" rx="2.5" fill="#21262D"/>
 <text x="68" y="2449" class="heat" text-anchor="end">MON</text>
 <text x="68" y="2477" class="heat" text-anchor="end">WED</text>
 <text x="68" y="2505" class="heat" text-anchor="end">FRI</text>
