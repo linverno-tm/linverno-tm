@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="2970" viewBox="0 0 900 2970" role="img" aria-labelledby="t d">
 <title id="t">Developer activity — WakaTime and GitHub</title>
-<desc id="d">Developer activity: 107h 06m of coding in the last 7 days, 7 of 7 active days, 41 projects analyzed across 33 technologies.</desc>
+<desc id="d">Developer activity: 107h 19m of coding in the last 7 days, 7 of 7 active days, 41 projects analyzed across 33 technologies.</desc>
 <style>
   text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; fill: #F0F6FC; font-variant-numeric: tabular-nums; }
   .title { font-size: 20px; font-weight: 700; letter-spacing: 0.4px; }
@@ -39,7 +39,7 @@
 <text x="876" y="46" class="range" text-anchor="end">CODING 17 DEC — 23 DEC 2026</text>
 <text x="876" y="68" class="label" text-anchor="end">UPDATED 24 DEC 2026</text>
 <rect x="24.5" y="96.5" width="200" height="87" rx="10" fill="#161B22" stroke="#30363D"/>
-<text x="44" y="142" class="kpi">107h 06m</text>
+<text x="44" y="142" class="kpi">107h 19m</text>
 <text x="44" y="164" class="label">CODING TIME · 7 DAYS</text>
 <rect x="241.5" y="96.5" width="200" height="87" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="261" y="142" class="kpi">7 / 7</text>
@@ -81,38 +81,38 @@
 <path d="M 339.52 424 V 278.83 Q 339.52 273.83 344.52 273.83 H 363.19 Q 368.19 273.83 368.19 278.83 V 424 Z" fill="#8B7CF6"/>
 <text x="353.86" y="265.83" class="val-hi" text-anchor="middle">22h 49m</text>
 <text x="353.86" y="446" class="axis" text-anchor="middle">TUE</text>
-<path d="M 388.95 424 V 299.49 Q 388.95 294.49 393.95 294.49 H 412.62 Q 417.62 294.49 417.62 299.49 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
-<text x="403.29" y="286.49" class="val" text-anchor="middle">19h 40m</text>
+<path d="M 388.95 424 V 298.06 Q 388.95 293.06 393.95 293.06 H 412.62 Q 417.62 293.06 417.62 298.06 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
+<text x="403.29" y="285.06" class="val" text-anchor="middle">19h 53m</text>
 <text x="403.29" y="446" class="axis" text-anchor="middle">WED</text>
 <rect x="464.5" y="200.5" width="411" height="263" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="484" y="230" class="label">LANGUAGE DISTRIBUTION</text>
 <text x="856" y="230" class="label" text-anchor="end">7 DAYS</text>
-<path d="M 549 294 A 56 56 0 0 1 567.05 296.99" fill="none" stroke="#8B7CF6" stroke-width="14"/>
-<path d="M 569.25 297.79 A 56 56 0 0 1 582.06 304.8" fill="none" stroke="#5FA8F5" stroke-width="14"/>
-<path d="M 583.92 306.22 A 56 56 0 0 1 589.94 311.8" fill="none" stroke="#4FC1B2" stroke-width="14"/>
-<path d="M 591.51 313.54 A 56 56 0 0 1 594.42 317.24" fill="none" stroke="#E0B25C" stroke-width="14"/>
-<path d="M 595.75 319.18 A 56 56 0 0 1 598.17 323.2" fill="none" stroke="#E27C9A" stroke-width="14"/>
-<path d="M 599.25 325.29 A 56 56 0 1 1 546.65 294.05" fill="none" stroke="#484F58" stroke-width="14"/>
-<text x="549" y="356" class="center" text-anchor="middle" style="font-size:18px">107h 06m</text>
+<path d="M 549 294 A 56 56 0 0 1 566.86 296.93" fill="none" stroke="#8B7CF6" stroke-width="14"/>
+<path d="M 569.07 297.72 A 56 56 0 0 1 582.74 305.31" fill="none" stroke="#5FA8F5" stroke-width="14"/>
+<path d="M 584.58 306.76 A 56 56 0 0 1 590.47 312.37" fill="none" stroke="#4FC1B2" stroke-width="14"/>
+<path d="M 592.01 314.14 A 56 56 0 0 1 595.16 318.3" fill="none" stroke="#E0B25C" stroke-width="14"/>
+<path d="M 596.45 320.26 A 56 56 0 0 1 598.81 324.41" fill="none" stroke="#E27C9A" stroke-width="14"/>
+<path d="M 599.84 326.52 A 56 56 0 1 1 546.65 294.05" fill="none" stroke="#484F58" stroke-width="14"/>
+<text x="549" y="356" class="center" text-anchor="middle" style="font-size:18px">107h 19m</text>
 <text x="549" y="372" class="center-sub" text-anchor="middle">TOTAL TIME</text>
 <circle cx="639" cy="287.5" r="4.5" fill="#8B7CF6"/>
 <text x="652" y="292" class="legend">Bash</text>
-<text x="856" y="292" class="meta" text-anchor="end">5h 50m · 5.4%</text>
+<text x="856" y="292" class="meta" text-anchor="end">5h 47m · 5.4%</text>
 <circle cx="639" cy="312.5" r="4.5" fill="#5FA8F5"/>
 <text x="652" y="317" class="legend">Markdown</text>
-<text x="856" y="317" class="meta" text-anchor="end">4h 39m · 4.3%</text>
+<text x="856" y="317" class="meta" text-anchor="end">4h 59m · 4.6%</text>
 <circle cx="639" cy="337.5" r="4.5" fill="#4FC1B2"/>
 <text x="652" y="342" class="legend">Image (png)</text>
-<text x="856" y="342" class="meta" text-anchor="end">2h 36m · 2.4%</text>
+<text x="856" y="342" class="meta" text-anchor="end">2h 35m · 2.4%</text>
 <circle cx="639" cy="362.5" r="4.5" fill="#E0B25C"/>
-<text x="652" y="367" class="legend">Python</text>
-<text x="856" y="367" class="meta" text-anchor="end">1h 30m · 1.4%</text>
+<text x="652" y="367" class="legend">Text</text>
+<text x="856" y="367" class="meta" text-anchor="end">1h 39m · 1.5%</text>
 <circle cx="639" cy="387.5" r="4.5" fill="#E27C9A"/>
-<text x="652" y="392" class="legend">C#</text>
-<text x="856" y="392" class="meta" text-anchor="end">1h 29m · 1.4%</text>
+<text x="652" y="392" class="legend">Python</text>
+<text x="856" y="392" class="meta" text-anchor="end">1h 31m · 1.4%</text>
 <circle cx="639" cy="412.5" r="4.5" fill="#484F58"/>
 <text x="652" y="417" class="legend dim">Other</text>
-<text x="856" y="417" class="meta" text-anchor="end">91h 03m · 85.0%</text>
+<text x="856" y="417" class="meta" text-anchor="end">90h 48m · 84.6%</text>
 <rect x="24.5" y="480.5" width="391" height="257" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="44" y="510" class="label">CODING HOURS HEATMAP</text>
 <text x="396" y="510" class="label" text-anchor="end">HOUR OF DAY</text>
@@ -221,11 +221,11 @@
 <rect x="432.5" y="480.5" width="443" height="257" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="452" y="510" class="label">CODING INSIGHTS</text>
 <text x="452" y="540" class="label">MOST USED LANGUAGE</text>
-<text x="452" y="562" class="ins">Bash<tspan class="ins-sub"> · 5h 50m</tspan></text>
+<text x="452" y="562" class="ins">Bash<tspan class="ins-sub"> · 5h 47m</tspan></text>
 <text x="654" y="540" class="label">MOST PRODUCTIVE DAY</text>
 <text x="654" y="562" class="ins">Tuesday<tspan class="ins-sub"> · 22h 49m</tspan></text>
 <text x="452" y="602" class="label">DAILY AVERAGE</text>
-<text x="452" y="624" class="ins">15h 18m</text>
+<text x="452" y="624" class="ins">15h 20m</text>
 <text x="654" y="602" class="label">LONGEST SESSION</text>
 <text x="654" y="624" class="ins">15h 50m<tspan class="ins-sub"> · Sun 08:09–23:59</tspan></text>
 <text x="452" y="664" class="label">ACTIVE DAYS</text>
@@ -488,13 +488,13 @@
 <text x="478" y="2256" class="sub faint">Android bulk SMS tool on Flutter. Two-stage xlsx/csv parse…</text>
 <text x="24" y="2356" class="sec">DEVELOPMENT ACTIVITY</text>
 <line x1="231.17" y1="2352" x2="574.8" y2="2352" stroke="#30363D" stroke-width="1"/>
-<text x="876" y="2356" class="label" text-anchor="end">GITHUB COMMITS · 24 JUN — 23 DEC 2026</text>
+<text x="876" y="2356" class="label" text-anchor="end">GITHUB COMMITS · 25 JUN — 24 DEC 2026</text>
 <rect x="24.5" y="2376.5" width="539" height="213" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="44" y="2406" class="label">COMMIT ACTIVITY</text>
 <text x="544" y="2406" class="label" text-anchor="end">ALL ANALYZED REPOSITORIES</text>
 <rect x="78" y="2440" width="11" height="11" rx="2.5" fill="#161B22"/>
 <rect x="78" y="2454" width="11" height="11" rx="2.5" fill="#161B22"/>
-<rect x="78" y="2468" width="11" height="11" rx="2.5" fill="#21262D"/>
+<rect x="78" y="2468" width="11" height="11" rx="2.5" fill="#161B22"/>
 <rect x="78" y="2482" width="11" height="11" rx="2.5" fill="#21262D"/>
 <rect x="78" y="2496" width="11" height="11" rx="2.5" fill="#21262D"/>
 <rect x="78" y="2510" width="11" height="11" rx="2.5" fill="#21262D"/>
@@ -683,6 +683,7 @@
 <rect x="442" y="2440" width="11" height="11" rx="2.5" fill="#21262D"/>
 <rect x="442" y="2454" width="11" height="11" rx="2.5" fill="#21262D"/>
 <rect x="442" y="2468" width="11" height="11" rx="2.5" fill="#21262D"/>
+<rect x="442" y="2482" width="11" height="11" rx="2.5" fill="#21262D"/>
 <text x="68" y="2449" class="heat" text-anchor="end">MON</text>
 <text x="68" y="2477" class="heat" text-anchor="end">WED</text>
 <text x="68" y="2505" class="heat" text-anchor="end">FRI</text>
