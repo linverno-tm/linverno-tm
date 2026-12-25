@@ -702,23 +702,6 @@
   },
   {
    "kind": "public",
-   "name": "hamkor-nasiya",
-   "description": "Ҳамкор Насия — Windows дастури (юклаб олиш)",
-   "url": "https://github.com/linverno-tm/hamkor-nasiya",
-   "stars": 0,
-   "forks": 0,
-   "category": "Business Software",
-   "platform": null,
-   "technologies": [],
-   "capabilities": [
-    "Installment & credit tracking",
-    "Desktop packaging"
-   ],
-   "maturity": "Active",
-   "rank": 3.4
-  },
-  {
-   "kind": "public",
    "name": "rizosavdo-sayt",
    "description": "RIZO sovgʻa doʻkoni sayti",
    "url": "https://github.com/linverno-tm/rizosavdo-sayt",
@@ -731,6 +714,23 @@
     "HTML"
    ],
    "capabilities": [],
+   "maturity": "Active",
+   "rank": 3.4
+  },
+  {
+   "kind": "public",
+   "name": "hamkor-nasiya",
+   "description": "Ҳамкор Насия — Windows дастури (юклаб олиш)",
+   "url": "https://github.com/linverno-tm/hamkor-nasiya",
+   "stars": 0,
+   "forks": 0,
+   "category": "Business Software",
+   "platform": null,
+   "technologies": [],
+   "capabilities": [
+    "Installment & credit tracking",
+    "Desktop packaging"
+   ],
    "maturity": "Active",
    "rank": 3.4
   },
@@ -2202,14 +2202,14 @@
    },
    {
     "date": "2026-12-25",
-    "count": 0
+    "count": 2
    }
   ],
-  "total": 480,
-  "last90": 327,
-  "activeProjects30": 6,
+  "total": 482,
+  "last90": 329,
+  "activeProjects30": 7,
   "longestStreak": 13,
-  "currentStreak": 0,
+  "currentStreak": 1,
   "mostActive": {
    "kind": "private",
    "commits": 81
