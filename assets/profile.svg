@@ -81,8 +81,8 @@
 <path d="M 339.52 424 V 288.26 Q 339.52 283.26 344.52 283.26 H 363.19 Q 368.19 283.26 368.19 288.26 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
 <text x="353.86" y="275.26" class="val" text-anchor="middle">21h 23m</text>
 <text x="353.86" y="446" class="axis" text-anchor="middle">FRI</text>
-<path d="M 388.95 424 V 332.84 Q 388.95 327.84 393.95 327.84 H 412.62 Q 417.62 327.84 417.62 332.84 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
-<text x="403.29" y="319.84" class="val" text-anchor="middle">14h 36m</text>
+<path d="M 388.95 424 V 332.82 Q 388.95 327.82 393.95 327.82 H 412.62 Q 417.62 327.82 417.62 332.82 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
+<text x="403.29" y="319.82" class="val" text-anchor="middle">14h 37m</text>
 <text x="403.29" y="446" class="axis" text-anchor="middle">SAT</text>
 <rect x="464.5" y="200.5" width="411" height="263" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="484" y="230" class="label">LANGUAGE DISTRIBUTION</text>
