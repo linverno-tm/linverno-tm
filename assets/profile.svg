@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="2970" viewBox="0 0 900 2970" role="img" aria-labelledby="t d">
 <title id="t">Developer activity — WakaTime and GitHub</title>
-<desc id="d">Developer activity: 140h 29m of coding in the last 7 days, 7 of 7 active days, 41 projects analyzed across 33 technologies.</desc>
+<desc id="d">Developer activity: 133h 35m of coding in the last 7 days, 7 of 7 active days, 42 projects analyzed across 33 technologies.</desc>
 <style>
   text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; fill: #F0F6FC; font-variant-numeric: tabular-nums; }
   .title { font-size: 20px; font-weight: 700; letter-spacing: 0.4px; }
@@ -36,16 +36,16 @@
 <rect x="0.5" y="0.5" width="899" height="2969" rx="12" fill="none" stroke="#30363D"/>
 <text x="24" y="46" class="title">DEVELOPER ACTIVITY</text>
 <text x="24" y="68" class="label">WAKATIME + GITHUB • UPDATED DAILY</text>
-<text x="876" y="46" class="range" text-anchor="end">CODING 20 DEC — 26 DEC 2026</text>
-<text x="876" y="68" class="label" text-anchor="end">UPDATED 27 DEC 2026</text>
+<text x="876" y="46" class="range" text-anchor="end">CODING 21 DEC — 27 DEC 2026</text>
+<text x="876" y="68" class="label" text-anchor="end">UPDATED 28 DEC 2026</text>
 <rect x="24.5" y="96.5" width="200" height="87" rx="10" fill="#161B22" stroke="#30363D"/>
-<text x="44" y="142" class="kpi">140h 29m</text>
+<text x="44" y="142" class="kpi">133h 35m</text>
 <text x="44" y="164" class="label">CODING TIME · 7 DAYS</text>
 <rect x="241.5" y="96.5" width="200" height="87" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="261" y="142" class="kpi">7 / 7</text>
 <text x="261" y="164" class="label">ACTIVE CODING DAYS</text>
 <rect x="458.5" y="96.5" width="200" height="87" rx="10" fill="#161B22" stroke="#30363D"/>
-<text x="478" y="142" class="kpi">41</text>
+<text x="478" y="142" class="kpi">42</text>
 <text x="478" y="164" class="label">PROJECTS ANALYZED</text>
 <rect x="675.5" y="96.5" width="200" height="87" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="695" y="142" class="kpi">33</text>
@@ -63,56 +63,56 @@
 <text x="72" y="309.5" class="axis" text-anchor="end">18h</text>
 <line x1="82" y1="266" x2="428" y2="266" stroke="#21262D" stroke-width="1" stroke-dasharray="2 4"/>
 <text x="72" y="270" class="axis" text-anchor="end">24h</text>
-<path d="M 92.38 424 V 324.72 Q 92.38 319.72 97.38 319.72 H 116.05 Q 121.05 319.72 121.05 324.72 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
-<text x="106.71" y="311.72" class="val" text-anchor="middle">15h 50m</text>
-<text x="106.71" y="446" class="axis" text-anchor="middle">SUN</text>
-<path d="M 141.81 424 V 279.59 Q 141.81 274.59 146.81 274.59 H 165.48 Q 170.48 274.59 170.48 279.59 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
-<text x="156.14" y="266.59" class="val" text-anchor="middle">22h 42m</text>
-<text x="156.14" y="446" class="axis" text-anchor="middle">MON</text>
-<path d="M 191.24 424 V 278.83 Q 191.24 273.83 196.24 273.83 H 214.91 Q 219.91 273.83 219.91 278.83 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
-<text x="205.57" y="265.83" class="val" text-anchor="middle">22h 49m</text>
-<text x="205.57" y="446" class="axis" text-anchor="middle">TUE</text>
-<path d="M 240.67 424 V 298.06 Q 240.67 293.06 245.67 293.06 H 264.33 Q 269.33 293.06 269.33 298.06 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
-<text x="255" y="285.06" class="val" text-anchor="middle">19h 53m</text>
-<text x="255" y="446" class="axis" text-anchor="middle">WED</text>
-<path d="M 290.09 424 V 275.84 Q 290.09 270.84 295.09 270.84 H 313.76 Q 318.76 270.84 318.76 275.84 V 424 Z" fill="#8B7CF6"/>
-<text x="304.43" y="262.84" class="val-hi" text-anchor="middle">23h 16m</text>
-<text x="304.43" y="446" class="axis" text-anchor="middle">THU</text>
-<path d="M 339.52 424 V 288.26 Q 339.52 283.26 344.52 283.26 H 363.19 Q 368.19 283.26 368.19 288.26 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
-<text x="353.86" y="275.26" class="val" text-anchor="middle">21h 23m</text>
-<text x="353.86" y="446" class="axis" text-anchor="middle">FRI</text>
-<path d="M 388.95 424 V 332.82 Q 388.95 327.82 393.95 327.82 H 412.62 Q 417.62 327.82 417.62 332.82 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
-<text x="403.29" y="319.82" class="val" text-anchor="middle">14h 37m</text>
-<text x="403.29" y="446" class="axis" text-anchor="middle">SAT</text>
+<path d="M 92.38 424 V 279.59 Q 92.38 274.59 97.38 274.59 H 116.05 Q 121.05 274.59 121.05 279.59 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
+<text x="106.71" y="266.59" class="val" text-anchor="middle">22h 42m</text>
+<text x="106.71" y="446" class="axis" text-anchor="middle">MON</text>
+<path d="M 141.81 424 V 278.83 Q 141.81 273.83 146.81 273.83 H 165.48 Q 170.48 273.83 170.48 278.83 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
+<text x="156.14" y="265.83" class="val" text-anchor="middle">22h 49m</text>
+<text x="156.14" y="446" class="axis" text-anchor="middle">TUE</text>
+<path d="M 191.24 424 V 298.06 Q 191.24 293.06 196.24 293.06 H 214.91 Q 219.91 293.06 219.91 298.06 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
+<text x="205.57" y="285.06" class="val" text-anchor="middle">19h 53m</text>
+<text x="205.57" y="446" class="axis" text-anchor="middle">WED</text>
+<path d="M 240.67 424 V 275.84 Q 240.67 270.84 245.67 270.84 H 264.33 Q 269.33 270.84 269.33 275.84 V 424 Z" fill="#8B7CF6"/>
+<text x="255" y="262.84" class="val-hi" text-anchor="middle">23h 16m</text>
+<text x="255" y="446" class="axis" text-anchor="middle">THU</text>
+<path d="M 290.09 424 V 288.26 Q 290.09 283.26 295.09 283.26 H 313.76 Q 318.76 283.26 318.76 288.26 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
+<text x="304.43" y="275.26" class="val" text-anchor="middle">21h 23m</text>
+<text x="304.43" y="446" class="axis" text-anchor="middle">FRI</text>
+<path d="M 339.52 424 V 332.82 Q 339.52 327.82 344.52 327.82 H 363.19 Q 368.19 327.82 368.19 332.82 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
+<text x="353.86" y="319.82" class="val" text-anchor="middle">14h 37m</text>
+<text x="353.86" y="446" class="axis" text-anchor="middle">SAT</text>
+<path d="M 388.95 424 V 370.17 Q 388.95 365.17 393.95 365.17 H 412.62 Q 417.62 365.17 417.62 370.17 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
+<text x="403.29" y="357.17" class="val" text-anchor="middle">8h 56m</text>
+<text x="403.29" y="446" class="axis" text-anchor="middle">SUN</text>
 <rect x="464.5" y="200.5" width="411" height="263" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="484" y="230" class="label">LANGUAGE DISTRIBUTION</text>
 <text x="856" y="230" class="label" text-anchor="end">7 DAYS</text>
-<path d="M 549 294 A 56 56 0 0 1 569.42 297.86" fill="none" stroke="#8B7CF6" stroke-width="14"/>
-<path d="M 571.59 298.76 A 56 56 0 0 1 581.34 304.28" fill="none" stroke="#5FA8F5" stroke-width="14"/>
-<path d="M 583.22 305.67 A 56 56 0 0 1 590.78 312.71" fill="none" stroke="#4FC1B2" stroke-width="14"/>
-<path d="M 592.31 314.5 A 56 56 0 0 1 596.85 320.91" fill="none" stroke="#E0B25C" stroke-width="14"/>
-<path d="M 598.03 322.94 A 56 56 0 0 1 600.1 327.08" fill="none" stroke="#E27C9A" stroke-width="14"/>
-<path d="M 601.01 329.24 A 56 56 0 1 1 546.65 294.05" fill="none" stroke="#484F58" stroke-width="14"/>
-<text x="549" y="356" class="center" text-anchor="middle" style="font-size:18px">140h 29m</text>
+<path d="M 549 294 A 56 56 0 0 1 568.6 297.54" fill="none" stroke="#8B7CF6" stroke-width="14"/>
+<path d="M 570.78 298.41 A 56 56 0 0 1 580.57 303.75" fill="none" stroke="#5FA8F5" stroke-width="14"/>
+<path d="M 582.48 305.11 A 56 56 0 0 1 590.43 312.33" fill="none" stroke="#4FC1B2" stroke-width="14"/>
+<path d="M 591.97 314.09 A 56 56 0 0 1 596.79 320.81" fill="none" stroke="#E0B25C" stroke-width="14"/>
+<path d="M 597.97 322.84 A 56 56 0 0 1 600.56 328.15" fill="none" stroke="#E27C9A" stroke-width="14"/>
+<path d="M 601.43 330.33 A 56 56 0 1 1 546.65 294.05" fill="none" stroke="#484F58" stroke-width="14"/>
+<text x="549" y="356" class="center" text-anchor="middle" style="font-size:18px">133h 35m</text>
 <text x="549" y="372" class="center-sub" text-anchor="middle">TOTAL TIME</text>
 <circle cx="639" cy="287.5" r="4.5" fill="#8B7CF6"/>
 <text x="652" y="292" class="legend">Bash</text>
-<text x="856" y="292" class="meta" text-anchor="end">8h 42m · 6.2%</text>
+<text x="856" y="292" class="meta" text-anchor="end">7h 55m · 5.9%</text>
 <circle cx="639" cy="312.5" r="4.5" fill="#5FA8F5"/>
 <text x="652" y="317" class="legend">Markdown</text>
-<text x="856" y="317" class="meta" text-anchor="end">4h 40m · 3.3%</text>
+<text x="856" y="317" class="meta" text-anchor="end">4h 25m · 3.3%</text>
 <circle cx="639" cy="337.5" r="4.5" fill="#4FC1B2"/>
 <text x="652" y="342" class="legend">Image (png)</text>
-<text x="856" y="342" class="meta" text-anchor="end">4h 18m · 3.1%</text>
+<text x="856" y="342" class="meta" text-anchor="end">4h 15m · 3.2%</text>
 <circle cx="639" cy="362.5" r="4.5" fill="#E0B25C"/>
 <text x="652" y="367" class="legend">Python</text>
-<text x="856" y="367" class="meta" text-anchor="end">3h 16m · 2.3%</text>
+<text x="856" y="367" class="meta" text-anchor="end">3h 16m · 2.4%</text>
 <circle cx="639" cy="387.5" r="4.5" fill="#E27C9A"/>
-<text x="652" y="392" class="legend">TypeScript</text>
-<text x="856" y="392" class="meta" text-anchor="end">1h 55m · 1.4%</text>
+<text x="652" y="392" class="legend">Image (jpeg)</text>
+<text x="856" y="392" class="meta" text-anchor="end">2h 20m · 1.8%</text>
 <circle cx="639" cy="412.5" r="4.5" fill="#484F58"/>
 <text x="652" y="417" class="legend dim">Other</text>
-<text x="856" y="417" class="meta" text-anchor="end">117h 37m · 83.7%</text>
+<text x="856" y="417" class="meta" text-anchor="end">111h 23m · 83.4%</text>
 <rect x="24.5" y="480.5" width="391" height="257" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="44" y="510" class="label">CODING HOURS HEATMAP</text>
 <text x="396" y="510" class="label" text-anchor="end">HOUR OF DAY</text>
@@ -120,96 +120,96 @@
 <text x="158.5" y="534" class="heat">06</text>
 <text x="239" y="534" class="heat">12</text>
 <text x="319.5" y="534" class="heat">18</text>
-<text x="68" y="556" class="heat" text-anchor="end">SUN</text>
-<rect x="78" y="542" width="22.83" height="20" rx="4" fill="#21262D"/>
-<rect x="104.83" y="542" width="22.83" height="20" rx="4" fill="#21262D"/>
-<rect x="131.67" y="542" width="22.83" height="20" rx="4" fill="#21262D"/>
-<rect x="158.5" y="542" width="22.83" height="20" rx="4" fill="#21262D"/>
+<text x="68" y="556" class="heat" text-anchor="end">MON</text>
+<rect x="78" y="542" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
+<rect x="104.83" y="542" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
+<rect x="131.67" y="542" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
+<rect x="158.5" y="542" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="185.33" y="542" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="212.17" y="542" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
+<rect x="212.17" y="542" width="22.83" height="20" rx="4" fill="#6f65c3"/>
 <rect x="239" y="542" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="265.83" y="542" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="292.67" y="542" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="319.5" y="542" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="346.33" y="542" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="373.17" y="542" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<text x="68" y="580" class="heat" text-anchor="end">MON</text>
+<text x="68" y="580" class="heat" text-anchor="end">TUE</text>
 <rect x="78" y="566" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="104.83" y="566" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="131.67" y="566" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="158.5" y="566" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
+<rect x="158.5" y="566" width="22.83" height="20" rx="4" fill="#6f65c3"/>
 <rect x="185.33" y="566" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="212.17" y="566" width="22.83" height="20" rx="4" fill="#6f65c3"/>
+<rect x="212.17" y="566" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="239" y="566" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="265.83" y="566" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="292.67" y="566" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="319.5" y="566" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="346.33" y="566" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="373.17" y="566" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<text x="68" y="604" class="heat" text-anchor="end">TUE</text>
+<text x="68" y="604" class="heat" text-anchor="end">WED</text>
 <rect x="78" y="590" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="104.83" y="590" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="131.67" y="590" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="158.5" y="590" width="22.83" height="20" rx="4" fill="#6f65c3"/>
-<rect x="185.33" y="590" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
+<rect x="158.5" y="590" width="22.83" height="20" rx="4" fill="#393862"/>
+<rect x="185.33" y="590" width="22.83" height="20" rx="4" fill="#6f65c3"/>
 <rect x="212.17" y="590" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="239" y="590" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="265.83" y="590" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="292.67" y="590" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="319.5" y="590" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
+<rect x="292.67" y="590" width="22.83" height="20" rx="4" fill="#6f65c3"/>
+<rect x="319.5" y="590" width="22.83" height="20" rx="4" fill="#534d90"/>
 <rect x="346.33" y="590" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="373.17" y="590" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<text x="68" y="628" class="heat" text-anchor="end">WED</text>
+<text x="68" y="628" class="heat" text-anchor="end">THU</text>
 <rect x="78" y="614" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="104.83" y="614" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="131.67" y="614" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="158.5" y="614" width="22.83" height="20" rx="4" fill="#393862"/>
-<rect x="185.33" y="614" width="22.83" height="20" rx="4" fill="#6f65c3"/>
+<rect x="158.5" y="614" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
+<rect x="185.33" y="614" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="212.17" y="614" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="239" y="614" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="265.83" y="614" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="292.67" y="614" width="22.83" height="20" rx="4" fill="#6f65c3"/>
-<rect x="319.5" y="614" width="22.83" height="20" rx="4" fill="#534d90"/>
+<rect x="292.67" y="614" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
+<rect x="319.5" y="614" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="346.33" y="614" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="373.17" y="614" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<text x="68" y="652" class="heat" text-anchor="end">THU</text>
+<text x="68" y="652" class="heat" text-anchor="end">FRI</text>
 <rect x="78" y="638" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="104.83" y="638" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="131.67" y="638" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="158.5" y="638" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="185.33" y="638" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="212.17" y="638" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="239" y="638" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
+<rect x="239" y="638" width="22.83" height="20" rx="4" fill="#6f65c3"/>
 <rect x="265.83" y="638" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="292.67" y="638" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="319.5" y="638" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
+<rect x="319.5" y="638" width="22.83" height="20" rx="4" fill="#6f65c3"/>
 <rect x="346.33" y="638" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="373.17" y="638" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<text x="68" y="676" class="heat" text-anchor="end">FRI</text>
-<rect x="78" y="662" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="104.83" y="662" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="131.67" y="662" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="158.5" y="662" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
+<rect x="373.17" y="638" width="22.83" height="20" rx="4" fill="#6f65c3"/>
+<text x="68" y="676" class="heat" text-anchor="end">SAT</text>
+<rect x="78" y="662" width="22.83" height="20" rx="4" fill="#534d90"/>
+<rect x="104.83" y="662" width="22.83" height="20" rx="4" fill="#534d90"/>
+<rect x="131.67" y="662" width="22.83" height="20" rx="4" fill="#393862"/>
+<rect x="158.5" y="662" width="22.83" height="20" rx="4" fill="#21262D"/>
 <rect x="185.33" y="662" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="212.17" y="662" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="239" y="662" width="22.83" height="20" rx="4" fill="#6f65c3"/>
+<rect x="239" y="662" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="265.83" y="662" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="292.67" y="662" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="319.5" y="662" width="22.83" height="20" rx="4" fill="#6f65c3"/>
-<rect x="346.33" y="662" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="373.17" y="662" width="22.83" height="20" rx="4" fill="#6f65c3"/>
-<text x="68" y="700" class="heat" text-anchor="end">SAT</text>
-<rect x="78" y="686" width="22.83" height="20" rx="4" fill="#534d90"/>
-<rect x="104.83" y="686" width="22.83" height="20" rx="4" fill="#534d90"/>
-<rect x="131.67" y="686" width="22.83" height="20" rx="4" fill="#393862"/>
+<rect x="346.33" y="662" width="22.83" height="20" rx="4" fill="#6f65c3"/>
+<rect x="373.17" y="662" width="22.83" height="20" rx="4" fill="#21262D"/>
+<text x="68" y="700" class="heat" text-anchor="end">SUN</text>
+<rect x="78" y="686" width="22.83" height="20" rx="4" fill="#21262D"/>
+<rect x="104.83" y="686" width="22.83" height="20" rx="4" fill="#21262D"/>
+<rect x="131.67" y="686" width="22.83" height="20" rx="4" fill="#21262D"/>
 <rect x="158.5" y="686" width="22.83" height="20" rx="4" fill="#21262D"/>
 <rect x="185.33" y="686" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="212.17" y="686" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="239" y="686" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
-<rect x="265.83" y="686" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
+<rect x="239" y="686" width="22.83" height="20" rx="4" fill="#534d90"/>
+<rect x="265.83" y="686" width="22.83" height="20" rx="4" fill="#393862"/>
 <rect x="292.67" y="686" width="22.83" height="20" rx="4" fill="#8B7CF6"/>
 <rect x="319.5" y="686" width="22.83" height="20" rx="4" fill="#6f65c3"/>
-<rect x="346.33" y="686" width="22.83" height="20" rx="4" fill="#6f65c3"/>
+<rect x="346.33" y="686" width="22.83" height="20" rx="4" fill="#534d90"/>
 <rect x="373.17" y="686" width="22.83" height="20" rx="4" fill="#21262D"/>
 <text x="44" y="720" class="heat">Less</text>
 <rect x="78" y="711" width="12" height="12" rx="3" fill="#21262D"/>
@@ -221,20 +221,20 @@
 <rect x="432.5" y="480.5" width="443" height="257" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="452" y="510" class="label">CODING INSIGHTS</text>
 <text x="452" y="540" class="label">MOST USED LANGUAGE</text>
-<text x="452" y="562" class="ins">Bash<tspan class="ins-sub"> · 8h 42m</tspan></text>
+<text x="452" y="562" class="ins">Bash<tspan class="ins-sub"> · 7h 55m</tspan></text>
 <text x="654" y="540" class="label">MOST PRODUCTIVE DAY</text>
 <text x="654" y="562" class="ins">Thursday<tspan class="ins-sub"> · 23h 16m</tspan></text>
 <text x="452" y="602" class="label">DAILY AVERAGE</text>
-<text x="452" y="624" class="ins">20h 04m</text>
+<text x="452" y="624" class="ins">19h 05m</text>
 <text x="654" y="602" class="label">LONGEST SESSION</text>
-<text x="654" y="624" class="ins">15h 50m<tspan class="ins-sub"> · Sun 08:09–23:59</tspan></text>
+<text x="654" y="624" class="ins">15h 33m<tspan class="ins-sub"> · Tue 08:26–23:59</tspan></text>
 <text x="452" y="664" class="label">ACTIVE DAYS</text>
 <text x="452" y="686" class="ins">7 / 7<tspan class="ins-sub"> · 100% of the week</tspan></text>
 <text x="654" y="664" class="label">PEAK HOURS</text>
-<text x="654" y="686" class="ins">10:00–12:00<tspan class="ins-sub"> · 13h 20m</tspan></text>
+<text x="654" y="686" class="ins">10:00–12:00<tspan class="ins-sub"> · 12h 57m</tspan></text>
 <text x="24" y="774" class="sec">PROJECT ECOSYSTEM</text>
 <line x1="201.53" y1="770" x2="577.54" y2="770" stroke="#30363D" stroke-width="1"/>
-<text x="876" y="774" class="label" text-anchor="end">41 PROJECTS · 19 PUBLIC · 22 PRIVATE</text>
+<text x="876" y="774" class="label" text-anchor="end">42 PROJECTS · 19 PUBLIC · 23 PRIVATE</text>
 <rect x="24.5" y="794.5" width="200" height="87" rx="10" fill="#161B22" stroke="#30363D"/>
 <circle cx="48" cy="819" r="4" fill="#8B7CF6"/>
 <text x="58" y="823" class="label">WEB</text>
@@ -243,7 +243,7 @@
 <rect x="241.5" y="794.5" width="200" height="87" rx="10" fill="#161B22" stroke="#30363D"/>
 <circle cx="265" cy="819" r="4" fill="#5FA8F5"/>
 <text x="275" y="823" class="label">BUSINESS SOFTWARE</text>
-<text x="261" y="851" class="big">15<tspan class="big-suffix" dx="5">projects</tspan></text>
+<text x="261" y="851" class="big">16<tspan class="big-suffix" dx="5">projects</tspan></text>
 <text x="261" y="869" class="sub">Python · JavaScript</text>
 <rect x="458.5" y="794.5" width="200" height="87" rx="10" fill="#161B22" stroke="#30363D"/>
 <circle cx="482" cy="819" r="4" fill="#4FC1B2"/>
@@ -252,14 +252,14 @@
 <text x="478" y="869" class="sub">Telegram Bot API</text>
 <rect x="675.5" y="794.5" width="200" height="87" rx="10" fill="#161B22" stroke="#30363D"/>
 <circle cx="699" cy="819" r="4" fill="#E0B25C"/>
-<text x="709" y="823" class="label">MOBILE</text>
-<text x="695" y="851" class="big">7<tspan class="big-suffix" dx="5">projects</tspan></text>
-<text x="695" y="869" class="sub">Flutter · Dart · Provider</text>
+<text x="709" y="823" class="label">EXPERIMENTAL</text>
+<text x="695" y="851" class="big">8<tspan class="big-suffix" dx="5">projects</tspan></text>
+<text x="695" y="869" class="sub">Python · JavaScript</text>
 <rect x="24.5" y="894.5" width="200" height="87" rx="10" fill="#161B22" stroke="#30363D"/>
 <circle cx="48" cy="919" r="4" fill="#E27C9A"/>
-<text x="58" y="923" class="label">EXPERIMENTAL</text>
+<text x="58" y="923" class="label">MOBILE</text>
 <text x="44" y="951" class="big">7<tspan class="big-suffix" dx="5">projects</tspan></text>
-<text x="44" y="969" class="sub">Python · JavaScript</text>
+<text x="44" y="969" class="sub">Flutter · Dart · Provider</text>
 <rect x="241.5" y="894.5" width="200" height="87" rx="10" fill="#161B22" stroke="#30363D"/>
 <circle cx="265" cy="919" r="4" fill="#9AA4B2"/>
 <text x="275" y="923" class="label">PRODUCTIVITY</text>
@@ -273,16 +273,16 @@
 <rect x="675.5" y="894.5" width="200" height="87" rx="10" fill="#161B22" stroke="#30363D"/>
 <circle cx="699" cy="919" r="4" fill="#5FA8F5"/>
 <text x="709" y="923" class="label">GAMES</text>
-<text x="695" y="951" class="big">4<tspan class="big-suffix" dx="5">projects</tspan></text>
+<text x="695" y="951" class="big">5<tspan class="big-suffix" dx="5">projects</tspan></text>
 <text x="695" y="969" class="sub">Flame · Flutter · Dart</text>
 <rect x="24.5" y="998.5" width="851" height="59" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="44" y="1033" class="label">PROJECT MATURITY</text>
 <rect x="214" y="1024" width="211.54" height="8" rx="4" fill="#21262D"/>
-<rect x="214" y="1024" width="75.39" height="8" rx="4" fill="#8B7CF6"/>
-<rect x="291.39" y="1024" width="126.99" height="8" rx="4" fill="#5f57a5"/>
-<rect x="420.38" y="1024" width="5.16" height="8" rx="4" fill="#424073"/>
+<rect x="214" y="1024" width="78.59" height="8" rx="4" fill="#8B7CF6"/>
+<rect x="294.59" y="1024" width="123.92" height="8" rx="4" fill="#5f57a5"/>
+<rect x="420.5" y="1024" width="5.04" height="8" rx="4" fill="#424073"/>
 <circle cx="457.54" cy="1028" r="4" fill="#8B7CF6"/>
-<text x="467.54" y="1032" class="label">ACTIVE 15</text>
+<text x="467.54" y="1032" class="label">ACTIVE 16</text>
 <circle cx="564.04" cy="1028" r="4" fill="#5f57a5"/>
 <text x="574.04" y="1032" class="label">MAINTAINED 25</text>
 <circle cx="707.02" cy="1028" r="4" fill="#424073"/>
@@ -293,38 +293,38 @@
 <rect x="24.5" y="1114.5" width="539" height="357" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="44" y="1144" class="label">MOST USED TECHNOLOGIES</text>
 <text x="544" y="1144" class="label" text-anchor="end">PROJECTS · SHARE</text>
-<text x="44" y="1178" class="name">JavaScript</text>
-<text x="544" y="1178" class="meta" text-anchor="end">21 projects · 51%</text>
+<text x="44" y="1178" class="name">Python</text>
+<text x="544" y="1178" class="meta" text-anchor="end">22 projects · 52%</text>
 <rect x="44" y="1186" width="500" height="5" rx="2.5" fill="#21262D"/>
-<rect x="44" y="1186" width="500" height="5" rx="2.5" fill="#5FA8F5"/>
-<text x="44" y="1212" class="name">Python</text>
-<text x="544" y="1212" class="meta" text-anchor="end">21 projects · 51%</text>
+<rect x="44" y="1186" width="500" height="5" rx="2.5" fill="#4FC1B2"/>
+<text x="44" y="1212" class="name">JavaScript</text>
+<text x="544" y="1212" class="meta" text-anchor="end">21 projects · 50%</text>
 <rect x="44" y="1220" width="500" height="5" rx="2.5" fill="#21262D"/>
-<rect x="44" y="1220" width="500" height="5" rx="2.5" fill="#4FC1B2"/>
+<rect x="44" y="1220" width="477.27" height="5" rx="2.5" fill="#5FA8F5"/>
 <text x="44" y="1246" class="name">Node.js</text>
-<text x="544" y="1246" class="meta" text-anchor="end">11 projects · 27%</text>
+<text x="544" y="1246" class="meta" text-anchor="end">11 projects · 26%</text>
 <rect x="44" y="1254" width="500" height="5" rx="2.5" fill="#21262D"/>
-<rect x="44" y="1254" width="261.9" height="5" rx="2.5" fill="#4FC1B2"/>
+<rect x="44" y="1254" width="250" height="5" rx="2.5" fill="#4FC1B2"/>
 <text x="44" y="1280" class="name">TypeScript</text>
 <text x="544" y="1280" class="meta" text-anchor="end">7 projects · 17%</text>
 <rect x="44" y="1288" width="500" height="5" rx="2.5" fill="#21262D"/>
-<rect x="44" y="1288" width="166.67" height="5" rx="2.5" fill="#5FA8F5"/>
+<rect x="44" y="1288" width="159.09" height="5" rx="2.5" fill="#5FA8F5"/>
 <text x="44" y="1314" class="name">Dart</text>
-<text x="544" y="1314" class="meta" text-anchor="end">6 projects · 15%</text>
+<text x="544" y="1314" class="meta" text-anchor="end">6 projects · 14%</text>
 <rect x="44" y="1322" width="500" height="5" rx="2.5" fill="#21262D"/>
-<rect x="44" y="1322" width="142.86" height="5" rx="2.5" fill="#8B7CF6"/>
+<rect x="44" y="1322" width="136.36" height="5" rx="2.5" fill="#8B7CF6"/>
 <text x="44" y="1348" class="name">Flutter</text>
-<text x="544" y="1348" class="meta" text-anchor="end">6 projects · 15%</text>
+<text x="544" y="1348" class="meta" text-anchor="end">6 projects · 14%</text>
 <rect x="44" y="1356" width="500" height="5" rx="2.5" fill="#21262D"/>
-<rect x="44" y="1356" width="142.86" height="5" rx="2.5" fill="#8B7CF6"/>
+<rect x="44" y="1356" width="136.36" height="5" rx="2.5" fill="#8B7CF6"/>
 <text x="44" y="1382" class="name">React</text>
-<text x="544" y="1382" class="meta" text-anchor="end">6 projects · 15%</text>
+<text x="544" y="1382" class="meta" text-anchor="end">6 projects · 14%</text>
 <rect x="44" y="1390" width="500" height="5" rx="2.5" fill="#21262D"/>
-<rect x="44" y="1390" width="142.86" height="5" rx="2.5" fill="#5FA8F5"/>
+<rect x="44" y="1390" width="136.36" height="5" rx="2.5" fill="#5FA8F5"/>
 <text x="44" y="1416" class="name">SQLite</text>
-<text x="544" y="1416" class="meta" text-anchor="end">6 projects · 15%</text>
+<text x="544" y="1416" class="meta" text-anchor="end">6 projects · 14%</text>
 <rect x="44" y="1424" width="500" height="5" rx="2.5" fill="#21262D"/>
-<rect x="44" y="1424" width="142.86" height="5" rx="2.5" fill="#E0B25C"/>
+<rect x="44" y="1424" width="136.36" height="5" rx="2.5" fill="#E0B25C"/>
 <text x="44" y="1452" class="label">OFTEN COMBINED</text>
 <text x="179.86" y="1452" class="sub">REST APIs + SQLite (2)  ·  React + SQLite (2)</text>
 <rect x="580.5" y="1114.5" width="295" height="357" rx="10" fill="#161B22" stroke="#30363D"/>
@@ -361,17 +361,17 @@
 <rect x="297.12" y="1574" width="60.84" height="15" rx="3" fill="none" stroke="#30363D"/>
 <text x="327.54" y="1584.5" class="tag" text-anchor="middle">PRIVATE</text>
 <text x="44" y="1585" class="name">Web Dashboard</text>
-<text x="44" y="1601" class="sub">React · Next.js · Tailwind CSS · JavaScript · Python</text>
+<text x="44" y="1601" class="sub">React · Next.js · Tailwind CSS · Python · JavaScript</text>
 <text x="44" y="1616" class="sub faint">Inventory management · Sales &amp; POS</text>
 <text x="422" y="1636.5" class="mat" text-anchor="end">ACTIVE</text>
 <rect x="297.12" y="1626" width="60.84" height="15" rx="3" fill="none" stroke="#30363D"/>
 <text x="327.54" y="1636.5" class="tag" text-anchor="middle">PRIVATE</text>
 <text x="44" y="1637" class="name">Web Platform</text>
-<text x="44" y="1653" class="sub">React · REST APIs · Flask · SQLite · JavaScript · Python</text>
+<text x="44" y="1653" class="sub">React · REST APIs · Flask · SQLite · Python · JavaScript</text>
 <text x="44" y="1668" class="sub faint">Excel &amp; PDF processing · API integration</text>
 <text x="422" y="1688.5" class="mat" text-anchor="end">ACTIVE</text>
 <text x="44" y="1689" class="name">mini-ges-site</text>
-<text x="44" y="1705" class="sub">Cloudflare Workers · JavaScript · Python</text>
+<text x="44" y="1705" class="sub">Cloudflare Workers · Python · JavaScript</text>
 <text x="44" y="1720" class="sub faint">MINI GES — mini gidroelektrostansiyalar sayti (Ulug&#39;nor G…</text>
 <text x="422" y="1740.5" class="mat" text-anchor="end">ACTIVE</text>
 <text x="44" y="1741" class="name">oltinkol-zona</text>
@@ -381,7 +381,7 @@
 <rect x="458.5" y="1528.5" width="417" height="277" rx="10" fill="#161B22" stroke="#30363D"/>
 <circle cx="482" cy="1553" r="4" fill="#5FA8F5"/>
 <text x="492" y="1557" class="label">BUSINESS SOFTWARE</text>
-<text x="856" y="1557" class="label" text-anchor="end">11 PROJECTS</text>
+<text x="856" y="1557" class="label" text-anchor="end">12 PROJECTS</text>
 <text x="856" y="1584.5" class="mat" text-anchor="end">MAINTAINED</text>
 <rect x="699.76" y="1574" width="60.84" height="15" rx="3" fill="none" stroke="#30363D"/>
 <text x="730.18" y="1584.5" class="tag" text-anchor="middle">PRIVATE</text>
@@ -394,7 +394,7 @@
 <text x="478" y="1668" class="sub faint">Buxgalteriya hisoboti generatori - faktura va kassa chekla…</text>
 <text x="856" y="1688.5" class="mat" text-anchor="end">ACTIVE</text>
 <text x="478" y="1689" class="name">linverno-tm.github.io</text>
-<text x="478" y="1705" class="sub">JavaScript · Python</text>
+<text x="478" y="1705" class="sub">Python · JavaScript</text>
 <text x="478" y="1720" class="sub faint">Muhammadabdulloh Tojiddinov — CRM, Telegram bot va mini ap…</text>
 <text x="856" y="1740.5" class="mat" text-anchor="end">ACTIVE</text>
 <rect x="731.12" y="1730" width="60.84" height="15" rx="3" fill="none" stroke="#30363D"/>
@@ -402,7 +402,7 @@
 <text x="478" y="1741" class="name">Retail Operations Platform II</text>
 <text x="478" y="1757" class="sub">React Native · React · TypeScript</text>
 <text x="478" y="1772" class="sub faint">Push notifications · Inventory management</text>
-<text x="478" y="1794" class="sub faint">+ 7 more projects</text>
+<text x="478" y="1794" class="sub faint">+ 8 more projects</text>
 <rect x="24.5" y="1822.5" width="417" height="277" rx="10" fill="#161B22" stroke="#30363D"/>
 <circle cx="48" cy="1847" r="4" fill="#4FC1B2"/>
 <text x="58" y="1851" class="label">AI &amp; AUTOMATION</text>
@@ -411,19 +411,19 @@
 <rect x="297.12" y="1868" width="60.84" height="15" rx="3" fill="none" stroke="#30363D"/>
 <text x="327.54" y="1878.5" class="tag" text-anchor="middle">PRIVATE</text>
 <text x="44" y="1879" class="name">Telegram Automation Bot</text>
-<text x="44" y="1895" class="sub">REST APIs · SQLite · Telegram Bot API · JavaScript</text>
+<text x="44" y="1895" class="sub">REST APIs · SQLite · Telegram Bot API · Python</text>
 <text x="44" y="1910" class="sub faint">Offline-first sync · Local database · Inventory management</text>
 <text x="422" y="1930.5" class="mat" text-anchor="end">ACTIVE</text>
 <rect x="297.12" y="1920" width="60.84" height="15" rx="3" fill="none" stroke="#30363D"/>
 <text x="327.54" y="1930.5" class="tag" text-anchor="middle">PRIVATE</text>
 <text x="44" y="1931" class="name">Telegram Automation Bot II</text>
-<text x="44" y="1947" class="sub">REST APIs · Telegram Bot API · JavaScript · Python</text>
+<text x="44" y="1947" class="sub">REST APIs · Telegram Bot API · Python · JavaScript</text>
 <text x="44" y="1962" class="sub faint">Authentication · Reporting &amp; analytics</text>
 <text x="422" y="1982.5" class="mat" text-anchor="end">ACTIVE</text>
 <rect x="297.12" y="1972" width="60.84" height="15" rx="3" fill="none" stroke="#30363D"/>
 <text x="327.54" y="1982.5" class="tag" text-anchor="middle">PRIVATE</text>
 <text x="44" y="1983" class="name">Telegram Automation Bot III</text>
-<text x="44" y="1999" class="sub">Cloudflare Workers · Cloudflare D1 · JavaScript · Python</text>
+<text x="44" y="1999" class="sub">Cloudflare Workers · Cloudflare D1 · Python · JavaScript</text>
 <text x="44" y="2014" class="sub faint">Telegram bot automation</text>
 <text x="422" y="2034.5" class="mat" text-anchor="end">MAINTAINED</text>
 <rect x="265.76" y="2024" width="60.84" height="15" rx="3" fill="none" stroke="#30363D"/>
@@ -460,7 +460,7 @@
 <rect x="297.12" y="2162" width="60.84" height="15" rx="3" fill="none" stroke="#30363D"/>
 <text x="327.54" y="2172.5" class="tag" text-anchor="middle">PRIVATE</text>
 <text x="44" y="2173" class="name">Software Project</text>
-<text x="44" y="2189" class="sub">JavaScript · Python</text>
+<text x="44" y="2189" class="sub">Python · JavaScript</text>
 <text x="44" y="2204" class="sub faint"></text>
 <text x="422" y="2224.5" class="mat" text-anchor="end">MAINTAINED</text>
 <rect x="265.76" y="2214" width="60.84" height="15" rx="3" fill="none" stroke="#30363D"/>
@@ -686,7 +686,7 @@
 <rect x="442" y="2482" width="11" height="11" rx="2.5" fill="#21262D"/>
 <rect x="442" y="2496" width="11" height="11" rx="2.5" fill="#393862"/>
 <rect x="442" y="2510" width="11" height="11" rx="2.5" fill="#21262D"/>
-<rect x="442" y="2524" width="11" height="11" rx="2.5" fill="#21262D"/>
+<rect x="442" y="2524" width="11" height="11" rx="2.5" fill="#393862"/>
 <text x="68" y="2449" class="heat" text-anchor="end">MON</text>
 <text x="68" y="2477" class="heat" text-anchor="end">WED</text>
 <text x="68" y="2505" class="heat" text-anchor="end">FRI</text>
@@ -699,12 +699,12 @@
 <rect x="142" y="2563" width="12" height="12" rx="3" fill="#8B7CF6"/>
 <text x="160" y="2572" class="heat">More</text>
 <rect x="580.5" y="2376.5" width="295" height="213" rx="10" fill="#161B22" stroke="#30363D"/>
-<text x="600" y="2422" class="kpi" style="font-size:26px">482<tspan class="kpi-suffix" dx="5">commits</tspan></text>
+<text x="600" y="2422" class="kpi" style="font-size:26px">486<tspan class="kpi-suffix" dx="5">commits</tspan></text>
 <text x="600" y="2442" class="label">LAST 26 WEEKS</text>
 <text x="600" y="2472" class="sub">Last 90 days</text>
-<text x="856" y="2472" class="legend" text-anchor="end">329 commits</text>
+<text x="856" y="2472" class="legend" text-anchor="end">333 commits</text>
 <text x="600" y="2500" class="sub">Active projects · 30 days</text>
-<text x="856" y="2500" class="legend" text-anchor="end">7</text>
+<text x="856" y="2500" class="legend" text-anchor="end">8</text>
 <text x="600" y="2528" class="sub">Longest streak</text>
 <text x="856" y="2528" class="legend" text-anchor="end">13 days</text>
 <text x="600" y="2556" class="sub">Most active</text>
@@ -713,10 +713,10 @@
 <line x1="147.3" y1="2622" x2="619.7" y2="2622" stroke="#30363D" stroke-width="1"/>
 <text x="876" y="2626" class="label" text-anchor="end">DERIVED FROM REPOSITORY DATA</text>
 <rect x="24.5" y="2646.5" width="851" height="199" rx="10" fill="#161B22" stroke="#30363D"/>
-<text x="44" y="2676" class="label">BUSINESS SOFTWARE · 15 PROJECTS</text>
-<text x="44" y="2694" class="body">Custom tools for sales, customer</text>
-<text x="44" y="2710" class="body">management and inventory with Python.</text>
-<text x="44" y="2726" class="sub faint">Sales &amp; POS · Customer management</text>
+<text x="44" y="2676" class="label">BUSINESS SOFTWARE · 16 PROJECTS</text>
+<text x="44" y="2694" class="body">Custom tools for sales, inventory and</text>
+<text x="44" y="2710" class="body">customer management with Python.</text>
+<text x="44" y="2726" class="sub faint">Sales &amp; POS · Inventory management</text>
 <text x="322.67" y="2676" class="label">AI &amp; AUTOMATION · 9 PROJECTS</text>
 <text x="322.67" y="2694" class="body">Telegram bots and API integrations with</text>
 <text x="322.67" y="2710" class="body">Telegram Bot API and JavaScript.</text>
@@ -725,9 +725,9 @@
 <text x="601.33" y="2694" class="body">Personal productivity applications with</text>
 <text x="601.33" y="2710" class="body">Flutter, Cloud Firestore and Firebase.</text>
 <text x="601.33" y="2726" class="sub faint">Task &amp; schedule management</text>
-<text x="44" y="2762" class="label">GAMES · 4 PROJECTS</text>
+<text x="44" y="2762" class="label">GAMES · 5 PROJECTS</text>
 <text x="44" y="2780" class="body">Games and interactive experiences with</text>
-<text x="44" y="2796" class="body">Flame, Flutter and JavaScript.</text>
+<text x="44" y="2796" class="body">Flame, Flutter and Python.</text>
 <text x="44" y="2812" class="sub faint">Game mechanics · Desktop packaging</text>
 <text x="322.67" y="2762" class="label">DEVELOPER TOOLS · 2 PROJECTS</text>
 <text x="322.67" y="2780" class="body">Internal utilities and developer</text>

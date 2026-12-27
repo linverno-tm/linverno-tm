@@ -4,10 +4,10 @@
  "partial": false,
  "generatedAt": "2026-12-27",
  "counts": {
-  "repositories": 45,
-  "projects": 41,
+  "repositories": 46,
+  "projects": 42,
   "public": 19,
-  "private": 22,
+  "private": 23,
   "excluded": 4
  },
  "projects": [
@@ -599,6 +599,24 @@
   },
   {
    "kind": "private",
+   "title": "Retail Operations Platform V",
+   "category": "Business Software",
+   "platform": null,
+   "technologies": [
+    "Python"
+   ],
+   "capabilities": [
+    "Inventory management",
+    "Sales & POS",
+    "Maps & geolocation",
+    "File import/export",
+    "Desktop packaging"
+   ],
+   "maturity": "Active",
+   "rank": 4.2
+  },
+  {
+   "kind": "private",
    "title": "Telegram Automation Bot IV",
    "category": "AI & Automation",
    "platform": "Web",
@@ -939,9 +957,9 @@
   {
    "name": "Business Software",
    "domain": true,
-   "count": 15,
+   "count": 16,
    "public": 7,
-   "private": 8,
+   "private": 9,
    "technologies": [
     "Python",
     "JavaScript",
@@ -952,11 +970,11 @@
    ],
    "capabilities": [
     "Sales & POS",
+    "Inventory management",
     "CI/CD pipelines",
     "Customer management",
-    "Excel & PDF processing",
-    "Inventory management",
-    "Reporting & analytics"
+    "Desktop packaging",
+    "Excel & PDF processing"
    ]
   },
   {
@@ -983,6 +1001,29 @@
    ]
   },
   {
+   "name": "Experimental",
+   "domain": true,
+   "count": 8,
+   "public": 1,
+   "private": 7,
+   "technologies": [
+    "Python",
+    "JavaScript",
+    "Flutter",
+    "REST APIs",
+    "SQLite",
+    "Dart"
+   ],
+   "capabilities": [
+    "Desktop packaging",
+    "AI integration",
+    "API integration",
+    "Authentication",
+    "CI/CD pipelines",
+    "Excel & PDF processing"
+   ]
+  },
+  {
    "name": "Mobile Applications",
    "domain": false,
    "count": 7,
@@ -1003,29 +1044,6 @@
     "Cloud synchronization",
     "Native platform integration",
     "Offline-first sync"
-   ]
-  },
-  {
-   "name": "Experimental",
-   "domain": true,
-   "count": 7,
-   "public": 1,
-   "private": 6,
-   "technologies": [
-    "Python",
-    "JavaScript",
-    "Flutter",
-    "REST APIs",
-    "SQLite",
-    "Dart"
-   ],
-   "capabilities": [
-    "AI integration",
-    "API integration",
-    "Authentication",
-    "CI/CD pipelines",
-    "Desktop packaging",
-    "Excel & PDF processing"
    ]
   },
   {
@@ -1077,24 +1095,24 @@
   {
    "name": "Games",
    "domain": true,
-   "count": 4,
+   "count": 5,
    "public": 1,
-   "private": 3,
+   "private": 4,
    "technologies": [
     "Flame",
     "Flutter",
     "Dart",
-    "JavaScript",
     "Python",
+    "JavaScript",
     "Next.js"
    ],
    "capabilities": [
     "CI/CD pipelines",
-    "Game mechanics",
     "Desktop packaging",
-    "Reporting & analytics",
-    "SMS & messaging",
-    "Static site generation"
+    "Game mechanics",
+    "File import/export",
+    "Inventory management",
+    "Reporting & analytics"
    ]
   },
   {
@@ -1148,231 +1166,231 @@
    "group": "web",
    "language": true,
    "count": 22,
-   "percent": 53.65853658536586
+   "percent": 52.38095238095239
+  },
+  {
+   "name": "Python",
+   "group": "backend",
+   "language": true,
+   "count": 22,
+   "percent": 52.38095238095239
   },
   {
    "name": "JavaScript",
    "group": "web",
    "language": true,
    "count": 21,
-   "percent": 51.21951219512195
-  },
-  {
-   "name": "Python",
-   "group": "backend",
-   "language": true,
-   "count": 21,
-   "percent": 51.21951219512195
+   "percent": 50
   },
   {
    "name": "CSS",
    "group": "web",
    "language": true,
    "count": 14,
-   "percent": 34.146341463414636
+   "percent": 33.33333333333333
   },
   {
    "name": "Node.js",
    "group": "backend",
    "language": false,
    "count": 11,
-   "percent": 26.82926829268293
+   "percent": 26.190476190476193
   },
   {
    "name": "GitHub Actions",
    "group": "tools",
    "language": false,
    "count": 10,
-   "percent": 24.390243902439025
+   "percent": 23.809523809523807
   },
   {
    "name": "TypeScript",
    "group": "web",
    "language": true,
    "count": 7,
-   "percent": 17.073170731707318
+   "percent": 16.666666666666664
   },
   {
    "name": "Dart",
    "group": "mobile",
    "language": true,
    "count": 6,
-   "percent": 14.634146341463413
+   "percent": 14.285714285714285
   },
   {
    "name": "Flutter",
    "group": "mobile",
    "language": false,
    "count": 6,
-   "percent": 14.634146341463413
+   "percent": 14.285714285714285
   },
   {
    "name": "React",
    "group": "web",
    "language": false,
    "count": 6,
-   "percent": 14.634146341463413
+   "percent": 14.285714285714285
   },
   {
    "name": "SQLite",
    "group": "database",
    "language": false,
    "count": 6,
-   "percent": 14.634146341463413
+   "percent": 14.285714285714285
   },
   {
    "name": "Cloudflare Workers",
    "group": "backend",
    "language": false,
    "count": 5,
-   "percent": 12.195121951219512
+   "percent": 11.904761904761903
   },
   {
    "name": "PowerShell",
    "group": "tools",
    "language": true,
    "count": 5,
-   "percent": 12.195121951219512
+   "percent": 11.904761904761903
   },
   {
    "name": "REST APIs",
    "group": "backend",
    "language": false,
    "count": 5,
-   "percent": 12.195121951219512
+   "percent": 11.904761904761903
   },
   {
    "name": "Cloudflare D1",
    "group": "database",
    "language": false,
    "count": 4,
-   "percent": 9.75609756097561
+   "percent": 9.523809523809524
   },
   {
    "name": "Cloud Firestore",
    "group": "database",
    "language": false,
    "count": 3,
-   "percent": 7.317073170731707
+   "percent": 7.142857142857142
   },
   {
    "name": "Firebase",
    "group": "database",
    "language": false,
    "count": 3,
-   "percent": 7.317073170731707
+   "percent": 7.142857142857142
   },
   {
    "name": "Telegram Bot API",
    "group": "ai",
    "language": false,
    "count": 3,
-   "percent": 7.317073170731707
+   "percent": 7.142857142857142
   },
   {
    "name": "Flask",
    "group": "backend",
    "language": false,
    "count": 2,
-   "percent": 4.878048780487805
+   "percent": 4.761904761904762
   },
   {
    "name": "Next.js",
    "group": "web",
    "language": false,
    "count": 2,
-   "percent": 4.878048780487805
+   "percent": 4.761904761904762
   },
   {
    "name": "Provider",
    "group": "mobile",
    "language": false,
    "count": 2,
-   "percent": 4.878048780487805
+   "percent": 4.761904761904762
   },
   {
    "name": "Tailwind CSS",
    "group": "web",
    "language": false,
    "count": 2,
-   "percent": 4.878048780487805
+   "percent": 4.761904761904762
   },
   {
    "name": "C",
    "group": "backend",
    "language": true,
    "count": 1,
-   "percent": 2.4390243902439024
+   "percent": 2.380952380952381
   },
   {
    "name": "C++",
    "group": "backend",
    "language": true,
    "count": 1,
-   "percent": 2.4390243902439024
+   "percent": 2.380952380952381
   },
   {
    "name": "Cloud Functions",
    "group": "backend",
    "language": false,
    "count": 1,
-   "percent": 2.4390243902439024
+   "percent": 2.380952380952381
   },
   {
    "name": "Docker",
    "group": "tools",
    "language": false,
    "count": 1,
-   "percent": 2.4390243902439024
+   "percent": 2.380952380952381
   },
   {
    "name": "Flame",
    "group": "mobile",
    "language": false,
    "count": 1,
-   "percent": 2.4390243902439024
+   "percent": 2.380952380952381
   },
   {
    "name": "Kotlin",
    "group": "mobile",
    "language": true,
    "count": 1,
-   "percent": 2.4390243902439024
+   "percent": 2.380952380952381
   },
   {
    "name": "PHP",
    "group": "backend",
    "language": true,
    "count": 1,
-   "percent": 2.4390243902439024
+   "percent": 2.380952380952381
   },
   {
    "name": "React Native",
    "group": "mobile",
    "language": false,
    "count": 1,
-   "percent": 2.4390243902439024
+   "percent": 2.380952380952381
   },
   {
    "name": "Riverpod",
    "group": "mobile",
    "language": false,
    "count": 1,
-   "percent": 2.4390243902439024
+   "percent": 2.380952380952381
   },
   {
    "name": "Shell",
    "group": "tools",
    "language": true,
    "count": 1,
-   "percent": 2.4390243902439024
+   "percent": 2.380952380952381
   },
   {
    "name": "Tkinter",
    "group": "desktop",
    "language": false,
    "count": 1,
-   "percent": 2.4390243902439024
+   "percent": 2.380952380952381
   }
  ],
  "pairs": [
@@ -1457,7 +1475,7 @@
  "maturity": [
   {
    "name": "Active",
-   "count": 15
+   "count": 16
   },
   {
    "name": "Maintained",
@@ -2202,14 +2220,14 @@
    },
    {
     "date": "2026-12-27",
-    "count": 0
+    "count": 4
    }
   ],
-  "total": 482,
-  "last90": 329,
-  "activeProjects30": 7,
+  "total": 486,
+  "last90": 333,
+  "activeProjects30": 8,
   "longestStreak": 13,
-  "currentStreak": 0,
+  "currentStreak": 1,
   "mostActive": {
    "kind": "private",
    "commits": 81
