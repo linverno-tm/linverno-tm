@@ -69,7 +69,7 @@ Attendance, uniforms and payroll calculated from each employee's sales — runni
 #### ✨ Websites — live demos
 
 - **[BON! Café](https://linverno-tm.github.io/bon-cafe-landing/)** — trilingual cinematic landing page pitch.
-- **[MINI GES](https://linverno-tm.github.io/mini-ges-site/)** — site for small hydro-power plants (Ulug'nor, Baliqchi).
+- **[MINI GES](https://linverno.uz/mini-ges-site/)** — site for small hydro-power plants (Ulug'nor, Baliqchi).
 - **[Shuxrat o'g'li](https://linverno-tm.github.io/shuxrat-ogli-site/)** — brand site concept for a poultry producer, in Uzbek, Russian and English.
 - **[RIZO](https://github.com/linverno-tm/rizosavdo-sayt)** — gift shop website.
 
