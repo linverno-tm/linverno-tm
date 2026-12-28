@@ -270,7 +270,7 @@ function assertNoLeak(text, blocklist, label = 'output') {
 }
 
 function assertNoSecrets(text) {
-  if (/\b(waka_[0-9a-f-]{8,}|ghp_[A-Za-z0-9]{10,}|github_pat_[A-Za-z0-9_]{10,}|ghs_[A-Za-z0-9]{10,}|gho_[A-Za-z0-9]{10,})/.test(String(text))) {
+  if (/\b(waka_(?:[a-z]+_)?[A-Za-z0-9-]{8,}|gh[opsur]_[A-Za-z0-9]{10,}|github_pat_[A-Za-z0-9_]{10,})/.test(String(text))) {
     throw new Error('secret check failed: a token-like string appeared in the output — build aborted');
   }
 }
