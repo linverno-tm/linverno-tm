@@ -46,7 +46,7 @@ Scammers in Uzbekistan send fake APKs over Telegram that steal SMS codes. Qalqon
 <tr>
 <td width="50%" valign="top">
 
-#### 🌐 [HAMKOR SAVDO](https://github.com/linverno-tm/hamkor-savdo-site) — brand site + live price watch
+#### 🌐 [HAMKOR SAVDO](https://hamkorsavdo.uz/) — brand site + live price watch
 
 A story page plus a page per branch for the same retail chain — Next.js 16, React 19, Tailwind v4, no animation library. Next to it runs a **price watch**: competitors' posts in Telegram groups become prices in real time, and a daily PDF per shop carries only the new or changed prices.
 
