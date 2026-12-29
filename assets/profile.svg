@@ -81,15 +81,15 @@
 <path d="M 339.52 424 V 370.05 Q 339.52 365.05 344.52 365.05 H 363.19 Q 368.19 365.05 368.19 370.05 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
 <text x="353.86" y="357.05" class="val" text-anchor="middle">8h 57m</text>
 <text x="353.86" y="446" class="axis" text-anchor="middle">SUN</text>
-<path d="M 388.95 424 V 376.19 Q 388.95 371.19 393.95 371.19 H 412.62 Q 417.62 371.19 417.62 376.19 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
-<text x="403.29" y="363.19" class="val" text-anchor="middle">8h 01m</text>
+<path d="M 388.95 424 V 376.15 Q 388.95 371.15 393.95 371.15 H 412.62 Q 417.62 371.15 417.62 376.15 V 424 Z" fill="#6E60D9" fill-opacity="0.85"/>
+<text x="403.29" y="363.15" class="val" text-anchor="middle">8h 02m</text>
 <text x="403.29" y="446" class="axis" text-anchor="middle">MON</text>
 <rect x="464.5" y="200.5" width="411" height="263" rx="10" fill="#161B22" stroke="#30363D"/>
 <text x="484" y="230" class="label">LANGUAGE DISTRIBUTION</text>
 <text x="856" y="230" class="label" text-anchor="end">7 DAYS</text>
 <path d="M 549 294 A 56 56 0 0 1 570.04 298.1" fill="none" stroke="#8B7CF6" stroke-width="14"/>
-<path d="M 572.2 299.03 A 56 56 0 0 1 581.74 304.57" fill="none" stroke="#5FA8F5" stroke-width="14"/>
-<path d="M 583.61 305.98 A 56 56 0 0 1 590.26 312.14" fill="none" stroke="#4FC1B2" stroke-width="14"/>
+<path d="M 572.19 299.03 A 56 56 0 0 1 581.74 304.56" fill="none" stroke="#5FA8F5" stroke-width="14"/>
+<path d="M 583.61 305.97 A 56 56 0 0 1 590.26 312.14" fill="none" stroke="#4FC1B2" stroke-width="14"/>
 <path d="M 591.81 313.9 A 56 56 0 0 1 596.89 320.97" fill="none" stroke="#E0B25C" stroke-width="14"/>
 <path d="M 598.06 323 A 56 56 0 0 1 600.9 328.97" fill="none" stroke="#E27C9A" stroke-width="14"/>
 <path d="M 601.74 331.16 A 56 56 0 1 1 546.65 294.05" fill="none" stroke="#484F58" stroke-width="14"/>
